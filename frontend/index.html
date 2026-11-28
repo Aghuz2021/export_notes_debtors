@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Export_notes_Debtors | Procesador de CSV</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen bg-slate-100 text-slate-800 antialiased">
+
+    <!-- Barra superior -->
+    <header class="bg-slate-900 text-white shadow-sm">
+        <div class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
+            <div class="flex items-center gap-3">
+                <div class="flex h-9 w-9 items-center justify-center rounded-lg bg-blue-600 font-bold text-white">
+                    ED
+                </div>
+                <div>
+                    <h1 class="text-lg font-semibold tracking-tight">Export_notes_Debtors</h1>
+                    <p class="text-xs text-slate-400">Procesamiento y limpieza de padrones CSV</p>
+                </div>
+            </div>
+            <span class="rounded-full bg-slate-800 px-3 py-1 text-xs font-medium text-slate-300">
+                FastAPI + Pandas + Jinja2
+            </span>
+        </div>
+    </header>
+
+    <!-- Contenido principal -->
+    <main class="mx-auto max-w-6xl px-6 py-8 space-y-8">
+
+        <!-- Tarjeta de carga de CSV -->
+        <section class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
+            <div class="mb-6">
+                <h2 class="text-xl font-bold text-slate-900">Cargar archivo CSV</h2>
+                <p class="mt-1 text-sm text-slate-500">
+                    Seleccioná un archivo <code class="rounded bg-slate-100 px-1.5 py-0.5 text-slate-700">.csv</code>
+                    para estandarizar columnas, validar tipos de datos con Pandas y guardar el resultado en HTML.
+                </p>
+            </div>
+
+            <form action="/procesar-csv" method="post" enctype="multipart/form-data" class="space-y-5">
+                <label
+                    for="archivo"
+                    class="flex cursor-pointer flex-col items-center justify-center rounded-xl border-2 border-dashed border-slate-300 bg-slate-50 px-6 py-10 text-center transition hover:border-blue-500 hover:bg-blue-50/40"
+                >
+                    <svg class="mb-3 h-10 w-10 text-blue-600" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 16V4m0 0-4 4m4-4 4 4M4 16v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" />
+                    </svg>
+                    <span class="text-sm font-semibold text-slate-700">
+                        Hacé clic para elegir un archivo CSV
+                    </span>
+                    <span id="nombre-archivo" class="mt-1 text-xs text-slate-500">
+                        Ningún archivo seleccionado (formato permitido: .csv)
+                    </span>
+                    <input
+                        id="archivo"
+                        name="archivo"
+                        type="file"
+                        accept=".csv"
+                        required
+                        class="sr-only"
+                        onchange="document.getElementById('nombre-archivo').textContent = this.files[0] ? 'Archivo listo: ' + this.files[0].name : 'Ningún archivo seleccionado'"
+                    >
+                </label>
+
+                <div class="flex flex-wrap items-center justify-end gap-3">
+                    <a
+                        href="/"
+                        class="rounded-lg border border-slate-300 bg-white px-4 py-2.5 text-sm font-medium text-slate-700 transition hover:bg-slate-50"
+                    >
+                        Limpiar vista
+                    </a>
+                    <button
+                        type="submit"
+                        class="inline-flex items-center gap-2 rounded-lg bg-blue-600 px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2"
+                    >
+                        Procesar CSV y generar HTML
+                    </button>
+                </div>
+            </form>
+        </section>
+
+        <!-- Mensaje de error si ocurre alguna validación fallida -->
+        {% if error %}
+        <div class="rounded-xl border border-red-200 bg-red-50 p-4 text-sm text-red-800">
+            <strong class="font-semibold">Error al procesar el archivo:</strong> {{ error }}
+        </div>
+        {% endif %}
+
+        <!-- Confirmación de archivo guardado en disco -->
+        {% if archivo_guardado %}
+        <div class="flex flex-col justify-between gap-2 rounded-xl border border-emerald-200 bg-emerald-50 p-4 text-sm text-emerald-900 sm:flex-row sm:items-center">
+            <div>
+                <span class="font-semibold">HTML generado y guardado correctamente en:</span>
+                <code class="ml-1 rounded bg-emerald-100 px-2 py-0.5 text-xs text-emerald-950">{{ archivo_guardado }}</code>
+            </div>
+            <span class="inline-flex w-fit items-center rounded-full bg-emerald-600 px-2.5 py-0.5 text-xs font-medium text-white">
+                {{ registros | length }} registros
+            </span>
+        </div>
+        {% endif %}
+
+        <!-- Tabla de resultados recorrida con Jinja2 -->
+        {% if registros %}
+        <section class="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
+            <div class="flex items-center justify-between border-b border-slate-200 px-6 py-4">
+                <div>
+                    <h3 class="text-base font-bold text-slate-900">Datos limpios y validados</h3>
+                    <p class="text-xs text-slate-500">Vista previa renderizada directamente desde el JSON procesado</p>
+                </div>
+                <span class="rounded-md bg-slate-100 px-2.5 py-1 text-xs font-semibold text-slate-700">
+                    Total: {{ registros | length }} filas
+                </span>
+            </div>
+
+            <div class="overflow-x-auto">
+                <table class="min-w-full divide-y divide-slate-200 text-left text-sm">
+                    <thead class="bg-slate-50 text-xs font-semibold uppercase tracking-wider text-slate-600">
+                        <tr>
+                            {% for columna in columnas %}
+                            <th scope="col" class="px-4 py-3.5">{{ columna }}</th>
+                            {% endfor %}
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-100 bg-white">
+                        {% for fila in registros %}
+                        <tr class="transition hover:bg-slate-50/80">
+                            {% for columna in columnas %}
+                            <td class="whitespace-nowrap px-4 py-3 text-slate-700">
+                                {{ fila[columna] }}
+                            </td>
+                            {% endfor %}
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        </section>
+        {% endif %}
+
+    </main>
+
+</body>
+</html>

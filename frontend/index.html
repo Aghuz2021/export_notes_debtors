@@ -119,23 +119,45 @@
         </div>
         {% endif %}
 
+        <!-- Mensaje de éxito al generar notificaciones -->
+        {% if pdf_generado %}
+        <div class="rounded-xl border border-emerald-500/40 bg-emerald-950/50 px-4 py-3.5 text-sm text-emerald-200">
+            <span class="font-semibold text-emerald-300">Listo:</span> {{ pdf_generado }}
+        </div>
+        {% endif %}
+
         <!-- Resumen y tabla de registros -->
         {% if columnas %}
         <section class="overflow-hidden rounded-2xl border border-slate-800 bg-surface-900 shadow-xl shadow-black/25">
-            <div class="flex flex-col justify-between gap-3 border-b border-slate-800 px-6 py-4 sm:flex-row sm:items-center">
+            <div class="flex flex-col justify-between gap-4 border-b border-slate-800 px-6 py-4 sm:flex-row sm:items-center">
                 <div>
                     <h3 class="text-base font-bold text-white">Vista previa del CSV</h3>
                     <p class="text-xs text-slate-400">
                         Archivo: <span class="font-medium text-slate-200">{{ nombre_archivo }}</span>
                     </p>
                 </div>
-                <div class="flex items-center gap-2">
+
+                <div class="flex flex-wrap items-center gap-3">
                     <span class="rounded-lg border border-emerald-500/30 bg-emerald-500/10 px-3 py-1 text-xs font-semibold text-emerald-300">
                         {{ filas }} filas
                     </span>
                     <span class="rounded-lg border border-blue-500/30 bg-blue-500/10 px-3 py-1 text-xs font-semibold text-blue-300">
                         {{ columnas | length }} columnas
                     </span>
+
+                    <!-- Botón para generar notificaciones -->
+                    <form action="/generar-notificaciones" method="post" class="inline">
+                        <input type="hidden" name="nombre_archivo" value="{{ nombre_archivo }}">
+                        <button
+                            type="submit"
+                            class="inline-flex items-center gap-2 rounded-xl bg-emerald-600 px-4 py-2 text-xs font-semibold text-white shadow-lg shadow-emerald-600/25 transition hover:bg-emerald-500 focus:outline-none focus:ring-2 focus:ring-emerald-400 focus:ring-offset-2 focus:ring-offset-surface-900"
+                        >
+                            <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                            </svg>
+                            <span>Generar notificaciones</span>
+                        </button>
+                    </form>
                 </div>
             </div>
 

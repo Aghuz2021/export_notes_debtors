@@ -2,7 +2,7 @@
 
 from io import BytesIO
 import os
-from fastapi import FastAPI, File, Request, UploadFile
+from fastapi import FastAPI, File, Form, Request, UploadFile
 from fastapi.responses import HTMLResponse
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
@@ -10,9 +10,10 @@ import pandas as pd
 
 try:
     from backend.pipeline.modelado import exportar_a_gold, modelar_datos
+    from backend.pipeline.notificaciones import generar_notificaciones_desde_json
 except ImportError:
     from pipeline.modelado import exportar_a_gold, modelar_datos
-
+    from pipeline.notificaciones import generar_notificaciones_desde_json
 
 app = FastAPI(title="Export_notes_Debtors")
 
@@ -114,6 +115,51 @@ def cargar_csv(
             "registros": [],
             "pdf_generado": None,
             "error": f"No se pudo procesar o guardar el CSV: {exc}",
+        }
+
+    return templates.TemplateResponse(
+        request=request,
+        name="index.html",
+        context=contexto,
+    )
+
+@app.post("/generar-notificaciones", response_class=HTMLResponse)
+def generar_notificaciones(
+    request: Request,
+    nombre_archivo: str = Form(...),
+) -> HTMLResponse:
+    """Lee el JSON de backend/data/gold/ y genera el PDF con las notificaciones."""
+    nombre_seguro = os.path.basename(nombre_archivo)
+    try:
+        resultado = generar_notificaciones_desde_json(nombre_base=nombre_seguro)
+
+        nombre_sin_ext = os.path.splitext(nombre_seguro)[0]
+        ruta_csv_gold = os.path.join(RUTA_UPLOADS, "gold", f"{nombre_sin_ext}.csv")
+        df_gold = pd.read_csv(ruta_csv_gold)
+
+        mensaje_exito = (
+            f"Se generaron {resultado['cantidad']} notificaciones en PDF con fecha "
+            f"{resultado['fecha_creacion']} en: {resultado['ruta_pdf']}"
+        )
+
+        contexto = {
+            "nombre_archivo": nombre_seguro,
+            "ruta_csv": ruta_csv_gold,
+            "filas": len(df_gold),
+            "columnas": list(df_gold.columns),
+            "registros": df_gold.fillna("").to_dict(orient="records"),
+            "pdf_generado": mensaje_exito,
+            "error": None,
+        }
+    except Exception as exc:
+        contexto = {
+            "nombre_archivo": nombre_seguro,
+            "ruta_csv": None,
+            "filas": 0,
+            "columnas": [],
+            "registros": [],
+            "pdf_generado": None,
+            "error": f"No se pudieron generar las notificaciones: {exc}",
         }
 
     return templates.TemplateResponse(

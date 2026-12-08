@@ -28,7 +28,6 @@ def limpiar_columnas(df: pd.DataFrame) -> pd.DataFrame:
         "Teléfono 1",
         "Teléfono 2",
         "Correo",
-        "Cantidad de meses que debe (se auto completa)",
         "Fecha ultimo pago",
         "Fecha de la primer cuota en mora (Creado por agus)",
         "Dias de mora (Crado por agus)",

@@ -10,7 +10,8 @@
     "Titular 1": "Chamorro, Jorge Luis",
     "Plan Seleccionado": "7. Plan recupero social (84 de 5250)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "5.15",
@@ -23,7 +24,8 @@
     "Titular 1": "Albornoz, Miguel Antonio",
     "Plan Seleccionado": "8. Plan estandar B (24 de 82.000)",
     "Meses que debe (separar con coma \",\")": "3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11",
-    "Años": "2025, 2025, 2025, 2025, 2025, 2025, 2025, 2025, 2025, 2025, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026"
+    "Años": "2025, 2025, 2025, 2025, 2025, 2025, 2025, 2025, 2025, 2025, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 21
   },
   {
     "Codigo": "5.20",
@@ -36,7 +38,8 @@
     "Titular 1": "Mazzurco, Javier Alejandro",
     "Plan Seleccionado": "5. Plan estándar B (63 de 9500)",
     "Meses que debe (separar con coma \",\")": "10, 11",
-    "Años": "2026, 2026"
+    "Años": "2026, 2026",
+    "Cantidad de meses que debe": 2
   },
   {
     "Codigo": "5.25",
@@ -49,7 +52,8 @@
     "Titular 1": "Figueroa, Cristina Mabel",
     "Plan Seleccionado": "11. Plan recupero social (24 de 57400)",
     "Meses que debe (separar con coma \",\")": "6, 7, 8, 9, 10, 11, 12, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11",
-    "Años": "2025, 2025, 2025, 2025, 2025, 2025, 2025, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026"
+    "Años": "2025, 2025, 2025, 2025, 2025, 2025, 2025, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 18
   },
   {
     "Codigo": "6.2",
@@ -62,7 +66,8 @@
     "Titular 1": "Lopardo, Diego Hernan",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "10",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "6.4",
@@ -75,7 +80,8 @@
     "Titular 1": "Boghosian, Stella Maris",
     "Plan Seleccionado": "8. Plan estandar B (24 de 82.000)",
     "Meses que debe (separar con coma \",\")": "9, 10",
-    "Años": "2026, 2026"
+    "Años": "2026, 2026",
+    "Cantidad de meses que debe": 2
   },
   {
     "Codigo": "6.24",
@@ -88,7 +94,8 @@
     "Titular 1": "Lopez, Diego Alexis",
     "Plan Seleccionado": "10. Pago adelantado 5% de 98.407 (36 cuotas de 51.937,14)",
     "Meses que debe (separar con coma \",\")": "2, 3, 4, 5, 6, 7, 8, 9, 10, 7, 8, 9, 10, 11",
-    "Años": "2025, 2025, 2025, 2025, 2025, 2025, 2025, 2025, 2025, 2026, 2026, 2026, 2026, 2026"
+    "Años": "2025, 2025, 2025, 2025, 2025, 2025, 2025, 2025, 2025, 2026, 2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 14
   },
   {
     "Codigo": "7.4",
@@ -101,7 +108,8 @@
     "Titular 1": "Cejas, Jose Manuel",
     "Plan Seleccionado": "5. Plan estándar B (63 de 9500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "7.6",
@@ -114,7 +122,8 @@
     "Titular 1": "Bobeda, Pablo",
     "Plan Seleccionado": "5. Plan estándar B (63 de 9500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "7.15",
@@ -127,7 +136,8 @@
     "Titular 1": "Manfrin, Hernan Dario",
     "Plan Seleccionado": "6. Plan estándar C (42 de 13.500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "7.17",
@@ -140,7 +150,8 @@
     "Titular 1": "Acuña, Fernando Eugenio",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "7.24",
@@ -153,7 +164,8 @@
     "Titular 1": "Morena, Walter Diego ",
     "Plan Seleccionado": "6. Plan estándar C (42 de 13.500)",
     "Meses que debe (separar con coma \",\")": "5",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "3.3",
@@ -166,7 +178,8 @@
     "Titular 1": "Martinez, Gladys Raquel",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "3.12",
@@ -179,7 +192,8 @@
     "Titular 1": "Filippo, Ana Ligia",
     "Plan Seleccionado": "6. Plan estándar C (42 de 13.500)",
     "Meses que debe (separar con coma \",\")": "9, 10, 11",
-    "Años": "2026, 2026, 2026"
+    "Años": "2026, 2026, 2026",
+    "Cantidad de meses que debe": 3
   },
   {
     "Codigo": "3.14",
@@ -192,7 +206,8 @@
     "Titular 1": "Noguera, Sebastian Fernando Gabriel",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "3.23",
@@ -205,7 +220,8 @@
     "Titular 1": "Oliveri, Jorge Daniel",
     "Plan Seleccionado": "9. Pago adelantado 100% (1.574.515)",
     "Meses que debe (separar con coma \",\")": "6",
-    "Años": "2025"
+    "Años": "2025",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "4.16",
@@ -218,7 +234,8 @@
     "Titular 1": "Perez, Cesar Alfredo",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "4.22",
@@ -231,7 +248,8 @@
     "Titular 1": "Genga, Hector Ariel",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "4.25",
@@ -244,7 +262,8 @@
     "Titular 1": "Perez, Mauricio Ramiro",
     "Plan Seleccionado": "5. Plan estándar B (63 de 9500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "4.26",
@@ -257,7 +276,8 @@
     "Titular 1": "Suarez, Adriana Cecilia",
     "Plan Seleccionado": "8. Plan estandar B (24 de 82.000)",
     "Meses que debe (separar con coma \",\")": "7, 8, 9, 11, 1, 2, 4, 6, 7, 8, 9, 10, 11, 12, 1, 2, 3, 4, 5",
-    "Años": "2024, 2024, 2024, 2024, 2025, 2025, 2025, 2025, 2025, 2025, 2025, 2025, 2025, 2025, 2026, 2026, 2026, 2026, 2026"
+    "Años": "2024, 2024, 2024, 2024, 2025, 2025, 2025, 2025, 2025, 2025, 2025, 2025, 2025, 2025, 2026, 2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 19
   },
   {
     "Codigo": "11.3",
@@ -270,7 +290,8 @@
     "Titular 1": "Allocati, Maria Mercedes",
     "Plan Seleccionado": "10. Pago adelantado 5% de 98.407 (36 cuotas de 51.937,14)",
     "Meses que debe (separar con coma \",\")": "8, 9",
-    "Años": "2026, 2026"
+    "Años": "2026, 2026",
+    "Cantidad de meses que debe": 2
   },
   {
     "Codigo": "11.9",
@@ -283,7 +304,8 @@
     "Titular 1": "Braga, Mariela Ines",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "10",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "11.10",
@@ -296,7 +318,8 @@
     "Titular 1": "Pereyra, Claudio Hernan",
     "Plan Seleccionado": "7. Plan recupero social (84 de 5250)",
     "Meses que debe (separar con coma \",\")": "6, 7, 8, 9, 10, 11",
-    "Años": "2026, 2026, 2026, 2026, 2026, 2026"
+    "Años": "2026, 2026, 2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 6
   },
   {
     "Codigo": "11.14",
@@ -309,7 +332,8 @@
     "Titular 1": "Griguoli, Gabriel Alejandro",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "10, 11",
-    "Años": "2026, 2026"
+    "Años": "2026, 2026",
+    "Cantidad de meses que debe": 2
   },
   {
     "Codigo": "11.28",
@@ -322,7 +346,8 @@
     "Titular 1": "Herrera Polak, Elizabeth Letizia",
     "Plan Seleccionado": "6. Plan estándar C (42 de 13.500)",
     "Meses que debe (separar con coma \",\")": "7, 8, 9, 10",
-    "Años": "2026, 2026, 2026, 2026"
+    "Años": "2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 4
   },
   {
     "Codigo": "11.29",
@@ -335,7 +360,8 @@
     "Titular 1": "Salas, Vanina Vanesa",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "10, 11",
-    "Años": "2026, 2026"
+    "Años": "2026, 2026",
+    "Cantidad de meses que debe": 2
   },
   {
     "Codigo": "11.31",
@@ -348,7 +374,8 @@
     "Titular 1": "Maidana, Olga Beatriz",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "7, 9, 11",
-    "Años": "2026, 2026, 2026"
+    "Años": "2026, 2026, 2026",
+    "Cantidad de meses que debe": 3
   },
   {
     "Codigo": "30.9",
@@ -361,7 +388,8 @@
     "Titular 1": "Avellaneda, Jorge Dario Ruben",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "9, 10, 11",
-    "Años": "2026, 2026, 2026"
+    "Años": "2026, 2026, 2026",
+    "Cantidad de meses que debe": 3
   },
   {
     "Codigo": "30.26",
@@ -374,7 +402,8 @@
     "Titular 1": "Vanini, Adriana Lorena",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "30.31",
@@ -387,7 +416,8 @@
     "Titular 1": "Paciocco, Hernan Dario",
     "Plan Seleccionado": "5. Plan estándar B (63 de 9500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "34.4",
@@ -400,7 +430,8 @@
     "Titular 1": "Chibel, Eladia Araceli",
     "Plan Seleccionado": "6. Plan estándar C (42 de 13.500)",
     "Meses que debe (separar con coma \",\")": "10, 11",
-    "Años": "2026, 2026"
+    "Años": "2026, 2026",
+    "Cantidad de meses que debe": 2
   },
   {
     "Codigo": "34.13",
@@ -413,7 +444,8 @@
     "Titular 1": "Piazza, Sabrina Silvia",
     "Plan Seleccionado": "7. Plan recupero social (84 de 5250)",
     "Meses que debe (separar con coma \",\")": "9, 10, 11",
-    "Años": "2026, 2026, 2026"
+    "Años": "2026, 2026, 2026",
+    "Cantidad de meses que debe": 3
   },
   {
     "Codigo": "34.21",
@@ -426,7 +458,8 @@
     "Titular 1": "Rozencveig, Adrian Patricio",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "10, 11",
-    "Años": "2026, 2026"
+    "Años": "2026, 2026",
+    "Cantidad de meses que debe": 2
   },
   {
     "Codigo": "34.22",
@@ -439,7 +472,8 @@
     "Titular 1": "Gorgol, Gisela Edith",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "10",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "34.24",
@@ -452,7 +486,8 @@
     "Titular 1": "Alzogaray, Mercedes",
     "Plan Seleccionado": "7. Plan recupero social (84 de 5250)",
     "Meses que debe (separar con coma \",\")": "10",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "38.5",
@@ -465,7 +500,8 @@
     "Titular 1": "Gimenez, Roque Nicolas",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "10, 11",
-    "Años": "2026, 2026"
+    "Años": "2026, 2026",
+    "Cantidad de meses que debe": 2
   },
   {
     "Codigo": "38.11",
@@ -478,7 +514,8 @@
     "Titular 1": "Fernandez,Andrea Viviana",
     "Plan Seleccionado": "2. 50% Pago adelantado A (50% Y 42 de 7500)",
     "Meses que debe (separar con coma \",\")": "10, 11, 12, 1, 2, 3, 4, 5, 6, 7, 8, 9",
-    "Años": "2025, 2025, 2025, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026"
+    "Años": "2025, 2025, 2025, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 12
   },
   {
     "Codigo": "38.16",
@@ -491,7 +528,8 @@
     "Titular 1": "Sosa, Roberto Carlos",
     "Plan Seleccionado": "6. Plan estándar C (42 de 13.500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "38.29",
@@ -504,7 +542,8 @@
     "Titular 1": "Garcia, Yamila Soledad",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "38.31",
@@ -517,7 +556,8 @@
     "Titular 1": "Pando, Magali Florencia",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "10, 11",
-    "Años": "2026, 2026"
+    "Años": "2026, 2026",
+    "Cantidad de meses que debe": 2
   },
   {
     "Codigo": "38.32",
@@ -530,7 +570,8 @@
     "Titular 1": "Otero, Sergio José",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "39.7",
@@ -543,7 +584,8 @@
     "Titular 1": "Berges, Marcelo Daniel",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "9, 10, 11",
-    "Años": "2026, 2026, 2026"
+    "Años": "2026, 2026, 2026",
+    "Cantidad de meses que debe": 3
   },
   {
     "Codigo": "39.10",
@@ -556,7 +598,8 @@
     "Titular 1": "Nero, Ariel Fernando",
     "Plan Seleccionado": "8. Plan estandar B (24 de 82.000)",
     "Meses que debe (separar con coma \",\")": "12, 1, 2, 3, 4, 5, 6, 7, 8, 9",
-    "Años": "2025, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026"
+    "Años": "2025, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 10
   },
   {
     "Codigo": "39.16",
@@ -569,7 +612,8 @@
     "Titular 1": "Aviles, Sergio Hector",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "8, 9, 10, 11",
-    "Años": "2026, 2026, 2026, 2026"
+    "Años": "2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 4
   },
   {
     "Codigo": "39.21",
@@ -582,7 +626,8 @@
     "Titular 1": "Diaz, Andres Ernesto",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "39.29",
@@ -595,7 +640,8 @@
     "Titular 1": "Ferreira, Pamela Laura",
     "Plan Seleccionado": "8. Plan estandar B (24 de 82.000)",
     "Meses que debe (separar con coma \",\")": "7, 8, 9, 10, 11",
-    "Años": "2026, 2026, 2026, 2026, 2026"
+    "Años": "2026, 2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 5
   },
   {
     "Codigo": "39.32",
@@ -608,7 +654,8 @@
     "Titular 1": "Martinez, Fernando Javier",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "9, 10, 11",
-    "Años": "2026, 2026, 2026"
+    "Años": "2026, 2026, 2026",
+    "Cantidad de meses que debe": 3
   },
   {
     "Codigo": "41.4",
@@ -621,7 +668,8 @@
     "Titular 1": "Gallardo, Karina Laura",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "41.5",
@@ -634,7 +682,8 @@
     "Titular 1": "Baulies, Alejandro Martin",
     "Plan Seleccionado": "6. Plan estándar C (42 de 13.500)",
     "Meses que debe (separar con coma \",\")": "12, 1, 2, 3, 4",
-    "Años": "2025, 2026, 2026, 2026, 2026"
+    "Años": "2025, 2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 5
   },
   {
     "Codigo": "41.6",
@@ -647,7 +696,8 @@
     "Titular 1": "Gorkic, Mariana",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "6, 7, 8, 9, 10, 11",
-    "Años": "2026, 2026, 2026, 2026, 2026, 2026"
+    "Años": "2026, 2026, 2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 6
   },
   {
     "Codigo": "41.29",
@@ -660,7 +710,8 @@
     "Titular 1": "D' Amico, Mayra Analia",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "10, 11",
-    "Años": "2026, 2026"
+    "Años": "2026, 2026",
+    "Cantidad de meses que debe": 2
   },
   {
     "Codigo": "42.5",
@@ -673,7 +724,8 @@
     "Titular 1": "Valiente, Juan Guillermo",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "9",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "42.8",
@@ -686,7 +738,8 @@
     "Titular 1": "Gonzalez Almada, Ricardo Gabriel",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "3, 4, 5, 6, 7, 8, 9, 10, 11",
-    "Años": "2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026"
+    "Años": "2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 9
   },
   {
     "Codigo": "42.10",
@@ -699,7 +752,8 @@
     "Titular 1": "Rade, Daniel Adrian",
     "Plan Seleccionado": "5. Plan estándar B (63 de 9500)",
     "Meses que debe (separar con coma \",\")": "5, 6, 7, 8, 9, 10, 11",
-    "Años": "2026, 2026, 2026, 2026, 2026, 2026, 2026"
+    "Años": "2026, 2026, 2026, 2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 7
   },
   {
     "Codigo": "42.16",
@@ -712,7 +766,8 @@
     "Titular 1": "Rollandi, Graciela Alicia ",
     "Plan Seleccionado": "8. Plan estandar B (24 de 82.000)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "42.17",
@@ -725,7 +780,8 @@
     "Titular 1": "Pini, Vanesa Veronica",
     "Plan Seleccionado": "6. Plan estándar C (42 de 13.500)",
     "Meses que debe (separar con coma \",\")": "9, 10, 11",
-    "Años": "2026, 2026, 2026"
+    "Años": "2026, 2026, 2026",
+    "Cantidad de meses que debe": 3
   },
   {
     "Codigo": "42.20",
@@ -738,7 +794,8 @@
     "Titular 1": "Caballero, Claudio Eugenio",
     "Plan Seleccionado": "10. Pago adelantado 5% de 98.407 (36 cuotas de 51.937,14)",
     "Meses que debe (separar con coma \",\")": "6, 7, 8, 9, 10, 11, 12, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11",
-    "Años": "2025, 2025, 2025, 2025, 2025, 2025, 2025, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026"
+    "Años": "2025, 2025, 2025, 2025, 2025, 2025, 2025, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 18
   },
   {
     "Codigo": "42.22",
@@ -751,7 +808,8 @@
     "Titular 1": "Gutierrez, Pablo Danielo",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "4, 5, 6, 7, 8, 9, 10, 11, 12, 5, 6, 7, 8, 9, 10, 11",
-    "Años": "2025, 2025, 2025, 2025, 2025, 2025, 2025, 2025, 2025, 2026, 2026, 2026, 2026, 2026, 2026, 2026"
+    "Años": "2025, 2025, 2025, 2025, 2025, 2025, 2025, 2025, 2025, 2026, 2026, 2026, 2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 16
   },
   {
     "Codigo": "42.23",
@@ -764,7 +822,8 @@
     "Titular 1": "Herrera, Sabrina Fernanda",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "10, 11",
-    "Años": "2026, 2026"
+    "Años": "2026, 2026",
+    "Cantidad de meses que debe": 2
   },
   {
     "Codigo": "42.24",
@@ -777,7 +836,8 @@
     "Titular 1": "Manuele, Gisela Alejandra",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11, 12, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11",
-    "Años": "2025, 2025, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026"
+    "Años": "2025, 2025, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 13
   },
   {
     "Codigo": "42.28",
@@ -790,7 +850,8 @@
     "Titular 1": "Casino, Jesica Violeta",
     "Plan Seleccionado": "6. Plan estándar C (42 de 13.500)",
     "Meses que debe (separar con coma \",\")": "11, 11",
-    "Años": "2025, 2026"
+    "Años": "2025, 2026",
+    "Cantidad de meses que debe": 2
   },
   {
     "Codigo": "43.7",
@@ -803,7 +864,8 @@
     "Titular 1": "Gonzalez, Patricia Elisabet",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "43.9",
@@ -816,7 +878,8 @@
     "Titular 1": "Lauces, Rocio Soledad",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "43.15",
@@ -829,7 +892,8 @@
     "Titular 1": "Turanzas Fernandez, Maria soledad",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "9, 10, 11",
-    "Años": "2026, 2026, 2026"
+    "Años": "2026, 2026, 2026",
+    "Cantidad de meses que debe": 3
   },
   {
     "Codigo": "43.22",
@@ -842,7 +906,8 @@
     "Titular 1": "Diosquez, Walter Alejandro",
     "Plan Seleccionado": "6. Plan estándar C (42 de 13.500)",
     "Meses que debe (separar con coma \",\")": "8",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "44.8",
@@ -855,7 +920,8 @@
     "Titular 1": "Accini, Josefina Victoria ",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "44.9",
@@ -868,7 +934,8 @@
     "Titular 1": "Luque, Marcelo Ruben",
     "Plan Seleccionado": "3. 50% Pago adelantado B (50% y de 84 de 3.750)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "44.24",
@@ -881,7 +948,8 @@
     "Titular 1": "Ramirez, Ramon Hilario",
     "Plan Seleccionado": "9. Pago adelantado 100% (1.574.515)",
     "Meses que debe (separar con coma \",\")": "2",
-    "Años": "2025"
+    "Años": "2025",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "44.29",
@@ -894,7 +962,8 @@
     "Titular 1": "Orellano, Silvia Alejandra",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "45.2",
@@ -907,7 +976,8 @@
     "Titular 1": "Seman, Damian Dario",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "8, 9, 10, 11",
-    "Años": "2026, 2026, 2026, 2026"
+    "Años": "2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 4
   },
   {
     "Codigo": "45.22",
@@ -920,7 +990,8 @@
     "Titular 1": "Gomez, Jacqueline Edith",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "45.23",
@@ -933,7 +1004,8 @@
     "Titular 1": "Torres Arce, Pablo Eduardo",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "8, 9, 10, 11",
-    "Años": "2026, 2026, 2026, 2026"
+    "Años": "2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 4
   },
   {
     "Codigo": "45.24",
@@ -946,7 +1018,8 @@
     "Titular 1": "Torres Arce, Jorge Nestor",
     "Plan Seleccionado": "2. 50% Pago adelantado A (50% Y 42 de 7500)",
     "Meses que debe (separar con coma \",\")": "10, 11",
-    "Años": "2026, 2026"
+    "Años": "2026, 2026",
+    "Cantidad de meses que debe": 2
   },
   {
     "Codigo": "45.29",
@@ -959,7 +1032,8 @@
     "Titular 1": "Celi, Stella Maris",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "45.30",
@@ -972,7 +1046,8 @@
     "Titular 1": "Medinilla, Brian Ramiro",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "10, 11",
-    "Años": "2026, 2026"
+    "Años": "2026, 2026",
+    "Cantidad de meses que debe": 2
   },
   {
     "Codigo": "45.32",
@@ -985,7 +1060,8 @@
     "Titular 1": "Gonzalez, Juan Horacio",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "10, 11",
-    "Años": "2026, 2026"
+    "Años": "2026, 2026",
+    "Cantidad de meses que debe": 2
   },
   {
     "Codigo": "46.11",
@@ -998,7 +1074,8 @@
     "Titular 1": "Martin, Fernando Javier",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "46.13",
@@ -1011,7 +1088,8 @@
     "Titular 1": "Araujo, Omar Ezequiel",
     "Plan Seleccionado": "5. Plan estándar B (63 de 9500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "46.15",
@@ -1024,7 +1102,8 @@
     "Titular 1": "Fuentes, Ezequiel Federico",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11",
-    "Años": "2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026"
+    "Años": "2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 11
   },
   {
     "Codigo": "46.16",
@@ -1037,7 +1116,8 @@
     "Titular 1": "Martinez, Gabriela Fernanda ",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "46.24",
@@ -1050,7 +1130,8 @@
     "Titular 1": "Mancini, Sergio Ariel",
     "Plan Seleccionado": "6. Plan estándar C (42 de 13.500)",
     "Meses que debe (separar con coma \",\")": "10, 11",
-    "Años": "2026, 2026"
+    "Años": "2026, 2026",
+    "Cantidad de meses que debe": 2
   },
   {
     "Codigo": "46.26",
@@ -1063,7 +1144,8 @@
     "Titular 1": "Alarcon, Doris Sandra",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "46.28",
@@ -1076,7 +1158,8 @@
     "Titular 1": "Ibarra,Elsa Beatriz",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "48.4",
@@ -1089,7 +1172,8 @@
     "Titular 1": "Medinilla, Sheila Samanta",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "7, 8, 9, 10, 11",
-    "Años": "2026, 2026, 2026, 2026, 2026"
+    "Años": "2026, 2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 5
   },
   {
     "Codigo": "48.10",
@@ -1102,7 +1186,8 @@
     "Titular 1": "Catalan, Marcelo",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "48.12",
@@ -1115,7 +1200,8 @@
     "Titular 1": "Muñoz, Daniel Patricio",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "10",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "48.14",
@@ -1128,7 +1214,8 @@
     "Titular 1": "Czekaj, Silvina Anabel",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "8, 9, 10, 11",
-    "Años": "2026, 2026, 2026, 2026"
+    "Años": "2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 4
   },
   {
     "Codigo": "49.2",
@@ -1141,7 +1228,8 @@
     "Titular 1": "Sanso, Marcela Emilse",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "49.3",
@@ -1154,7 +1242,8 @@
     "Titular 1": "Palacio, Erica Luján",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "10",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "49.10",
@@ -1167,7 +1256,8 @@
     "Titular 1": "Eirens, Diego Andres",
     "Plan Seleccionado": "5. Plan estándar B (63 de 9500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "   ",
@@ -1180,7 +1270,8 @@
     "Titular 1": "",
     "Plan Seleccionado": "",
     "Meses que debe (separar con coma \",\")": "9, 10, 11",
-    "Años": "2026, 2026, 2026"
+    "Años": "2026, 2026, 2026",
+    "Cantidad de meses que debe": 3
   },
   {
     "Codigo": "49.21",
@@ -1193,7 +1284,8 @@
     "Titular 1": "Varangot, Mariana",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "10, 11",
-    "Años": "2026, 2026"
+    "Años": "2026, 2026",
+    "Cantidad de meses que debe": 2
   },
   {
     "Codigo": "49.25",
@@ -1206,7 +1298,8 @@
     "Titular 1": "del Signore, Adrian Norberto",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "10",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "55.5",
@@ -1219,7 +1312,8 @@
     "Titular 1": "Baltar, Grisel Rosa",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "9, 10, 11",
-    "Años": "2026, 2026, 2026"
+    "Años": "2026, 2026, 2026",
+    "Cantidad de meses que debe": 3
   },
   {
     "Codigo": "55.16",
@@ -1232,7 +1326,8 @@
     "Titular 1": "Scarafia, Jose Roberto",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "9, 10, 11",
-    "Años": "2026, 2026, 2026"
+    "Años": "2026, 2026, 2026",
+    "Cantidad de meses que debe": 3
   },
   {
     "Codigo": "53.5",
@@ -1245,7 +1340,8 @@
     "Titular 1": "Bazan, Maria Verónica",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "53.7",
@@ -1258,7 +1354,8 @@
     "Titular 1": " Femia, Christian Claus",
     "Plan Seleccionado": "5. Plan estándar B (63 de 9500)",
     "Meses que debe (separar con coma \",\")": "10",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "53.8",
@@ -1271,7 +1368,8 @@
     "Titular 1": "Monda, Sebastian",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "53.16",
@@ -1284,7 +1382,8 @@
     "Titular 1": "Loiacono, Andrea Martha",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "10, 11",
-    "Años": "2026, 2026"
+    "Años": "2026, 2026",
+    "Cantidad de meses que debe": 2
   },
   {
     "Codigo": "53.20",
@@ -1297,7 +1396,8 @@
     "Titular 1": "Alfonsin, Alejandro Javier",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "9, 10, 11",
-    "Años": "2026, 2026, 2026"
+    "Años": "2026, 2026, 2026",
+    "Cantidad de meses que debe": 3
   },
   {
     "Codigo": "53.28",
@@ -1310,7 +1410,8 @@
     "Titular 1": " Lopez, Hernan",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "54.13",
@@ -1323,7 +1424,8 @@
     "Titular 1": "Alvarez, Emiliano Diego.",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "10, 11",
-    "Años": "2026, 2026"
+    "Años": "2026, 2026",
+    "Cantidad de meses que debe": 2
   },
   {
     "Codigo": "54.17",
@@ -1336,7 +1438,8 @@
     "Titular 1": "Diaz, Andrea Elizabeth ",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "56.3",
@@ -1349,7 +1452,8 @@
     "Titular 1": "Matos De Azevedo, Martin Rodrigo",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "56.8",
@@ -1362,7 +1466,8 @@
     "Titular 1": "Matera, Osvaldo",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "10",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "56.10",
@@ -1375,7 +1480,8 @@
     "Titular 1": "D'Ippolito, Susana Mirtha",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "10",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "56.19",
@@ -1388,7 +1494,8 @@
     "Titular 1": "Casanova Ferro, Ximena ",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "56.25",
@@ -1401,7 +1508,8 @@
     "Titular 1": "Rigiroli, Zulma Cristina",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "5, 6, 7, 8, 9, 10, 11",
-    "Años": "2026, 2026, 2026, 2026, 2026, 2026, 2026"
+    "Años": "2026, 2026, 2026, 2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 7
   },
   {
     "Codigo": "57.1",
@@ -1414,7 +1522,8 @@
     "Titular 1": "Forcada, Melina Lucia ",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "58.3",
@@ -1427,7 +1536,8 @@
     "Titular 1": "Arraygada, Monica Graciela",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "10",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "59.7",
@@ -1440,7 +1550,8 @@
     "Titular 1": "De Fazio, Pablo Gabriel",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "59.14",
@@ -1453,7 +1564,8 @@
     "Titular 1": "Maidana, Anahi Celeste ",
     "Plan Seleccionado": "8. Plan estandar B (24 de 82.000)",
     "Meses que debe (separar con coma \",\")": "7, 8, 9",
-    "Años": "2026, 2026, 2026"
+    "Años": "2026, 2026, 2026",
+    "Cantidad de meses que debe": 3
   },
   {
     "Codigo": "59.18",
@@ -1466,7 +1578,8 @@
     "Titular 1": " Rodriguez, Rosana Vanesa",
     "Plan Seleccionado": "6. Plan estándar C (42 de 13.500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "59.20",
@@ -1479,7 +1592,8 @@
     "Titular 1": "Ferri, Betiana Romina",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "8, 9, 10, 11",
-    "Años": "2026, 2026, 2026, 2026"
+    "Años": "2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 4
   },
   {
     "Codigo": "59.25",
@@ -1492,7 +1606,8 @@
     "Titular 1": "Malaga, Christian Rene",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "10, 11, 12, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11",
-    "Años": "2025, 2025, 2025, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026"
+    "Años": "2025, 2025, 2025, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 14
   },
   {
     "Codigo": "59.28",
@@ -1505,7 +1620,8 @@
     "Titular 1": "Arias, Maria Laura",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "8, 9, 10, 11",
-    "Años": "2026, 2026, 2026, 2026"
+    "Años": "2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 4
   },
   {
     "Codigo": "59.32",
@@ -1518,7 +1634,8 @@
     "Titular 1": " Sanguin, Victor Ariel",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "10",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "59.41",
@@ -1531,7 +1648,8 @@
     "Titular 1": "Avila Mezio, Carlos Sebastian",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "60.5",
@@ -1544,7 +1662,8 @@
     "Titular 1": "Ferraro, Maria Jimena",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "7, 8, 9, 10, 11",
-    "Años": "2026, 2026, 2026, 2026, 2026"
+    "Años": "2026, 2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 5
   },
   {
     "Codigo": "60.14",
@@ -1557,7 +1676,8 @@
     "Titular 1": "Gorgol, Raquel Andrea",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "10, 11",
-    "Años": "2026, 2026"
+    "Años": "2026, 2026",
+    "Cantidad de meses que debe": 2
   },
   {
     "Codigo": "61.7",
@@ -1570,7 +1690,8 @@
     "Titular 1": "Garcia, Diego Marcelino",
     "Plan Seleccionado": "5. Plan estándar B (63 de 9500)",
     "Meses que debe (separar con coma \",\")": "10, 11",
-    "Años": "2026, 2026"
+    "Años": "2026, 2026",
+    "Cantidad de meses que debe": 2
   },
   {
     "Codigo": "47.8",
@@ -1583,7 +1704,8 @@
     "Titular 1": " Rey, Gabriela Laura",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "47.9",
@@ -1596,7 +1718,8 @@
     "Titular 1": "Rey, Maximiliano Javier",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "47.15",
@@ -1609,7 +1732,8 @@
     "Titular 1": "Bustos, Cristian Juan",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "9, 10, 11",
-    "Años": "2026, 2026, 2026"
+    "Años": "2026, 2026, 2026",
+    "Cantidad de meses que debe": 3
   },
   {
     "Codigo": "47.30",
@@ -1622,7 +1746,8 @@
     "Titular 1": "Blanes, Pablo Enrique",
     "Plan Seleccionado": "6. Plan estándar C (42 de 13.500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "52.3",
@@ -1635,7 +1760,8 @@
     "Titular 1": "Sosa Oliva, Maria Fernanda",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "2, 5, 6, 1, 4, 10",
-    "Años": "2025, 2025, 2025, 2026, 2026, 2026"
+    "Años": "2025, 2025, 2025, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 6
   },
   {
     "Codigo": "52.5",
@@ -1648,7 +1774,8 @@
     "Titular 1": "Canasto, Vanina Gisela",
     "Plan Seleccionado": "8. Plan estandar B (24 de 82.000)",
     "Meses que debe (separar con coma \",\")": "8",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "52.10",
@@ -1661,7 +1788,8 @@
     "Titular 1": "Mandola, Romina Graciela",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "52.17",
@@ -1674,7 +1802,8 @@
     "Titular 1": "Manso, Eliana Vanesa",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "52.31",
@@ -1687,7 +1816,8 @@
     "Titular 1": "Palma, Maria Lorena",
     "Plan Seleccionado": "5. Plan estándar B (63 de 9500)",
     "Meses que debe (separar con coma \",\")": "10",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "50.8",
@@ -1700,7 +1830,8 @@
     "Titular 1": "Ciccare, Maria Laura",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "10, 11",
-    "Años": "2026, 2026"
+    "Años": "2026, 2026",
+    "Cantidad de meses que debe": 2
   },
   {
     "Codigo": "50.10",
@@ -1713,7 +1844,8 @@
     "Titular 1": "Lojo, Flavia Fernanda",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "9, 10, 11",
-    "Años": "2026, 2026, 2026"
+    "Años": "2026, 2026, 2026",
+    "Cantidad de meses que debe": 3
   },
   {
     "Codigo": "50.12",
@@ -1726,7 +1858,8 @@
     "Titular 1": "Krekac, Valeria Andrea",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "50.19",
@@ -1739,7 +1872,8 @@
     "Titular 1": "Piccirilli, Luis Oscar",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "50.20",
@@ -1752,7 +1886,8 @@
     "Titular 1": "Rizzi, Alejandro",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "8, 9, 10, 11",
-    "Años": "2026, 2026, 2026, 2026"
+    "Años": "2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 4
   },
   {
     "Codigo": "50.21",
@@ -1765,7 +1900,8 @@
     "Titular 1": "Rizzi, Tamara Carmela",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "10",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "50.25",
@@ -1778,7 +1914,8 @@
     "Titular 1": "Silveira, Ruben Marcos",
     "Plan Seleccionado": "10. Pago adelantado 5% de 98.407 (36 cuotas de 51.937,14)",
     "Meses que debe (separar con coma \",\")": "9, 10, 11",
-    "Años": "2026, 2026, 2026"
+    "Años": "2026, 2026, 2026",
+    "Cantidad de meses que debe": 3
   },
   {
     "Codigo": "51.1",
@@ -1791,7 +1928,8 @@
     "Titular 1": "Guiñazu, Carlos Mauricio",
     "Plan Seleccionado": "8. Plan estandar B (24 de 82.000)",
     "Meses que debe (separar con coma \",\")": "10, 11",
-    "Años": "2026, 2026"
+    "Años": "2026, 2026",
+    "Cantidad de meses que debe": 2
   },
   {
     "Codigo": "51.5",
@@ -1804,7 +1942,8 @@
     "Titular 1": "Calvo, Daniela",
     "Plan Seleccionado": "5. Plan estándar B (63 de 9500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "51.16",
@@ -1817,7 +1956,8 @@
     "Titular 1": "De Marco, Macarena Belen",
     "Plan Seleccionado": "8. Plan estandar B (24 de 82.000)",
     "Meses que debe (separar con coma \",\")": "9, 10, 11",
-    "Años": "2026, 2026, 2026"
+    "Años": "2026, 2026, 2026",
+    "Cantidad de meses que debe": 3
   },
   {
     "Codigo": "51.19",
@@ -1830,7 +1970,8 @@
     "Titular 1": "Danilluk, Lorena Soledad",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "51.22",
@@ -1843,7 +1984,8 @@
     "Titular 1": "Perna, Guillermo Jose",
     "Plan Seleccionado": "5. Plan estándar B (63 de 9500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "51.23",
@@ -1856,7 +1998,8 @@
     "Titular 1": "Taboada, Gabriel Matias ",
     "Plan Seleccionado": "10. Pago adelantado 5% de 98.407 (36 cuotas de 51.937,14)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "70.10",
@@ -1869,7 +2012,8 @@
     "Titular 1": " Moreira, Jorge Enrique",
     "Plan Seleccionado": "5. Plan estándar B (63 de 9500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "70.12",
@@ -1882,7 +2026,8 @@
     "Titular 1": "Aguilar, Genoveva Victoria",
     "Plan Seleccionado": "2. 50% Pago adelantado A (50% Y 42 de 7500)",
     "Meses que debe (separar con coma \",\")": "10",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "70.24",
@@ -1895,7 +2040,8 @@
     "Titular 1": "Ordoñez Sequeiros, Jhonn Carlos",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "10, 11",
-    "Años": "2026, 2026"
+    "Años": "2026, 2026",
+    "Cantidad de meses que debe": 2
   },
   {
     "Codigo": "70.26",
@@ -1908,7 +2054,8 @@
     "Titular 1": "Santamaria, Daniel Edgardo",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "10",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "62.13",
@@ -1921,7 +2068,8 @@
     "Titular 1": "Galvan, Catalina",
     "Plan Seleccionado": "7. Plan recupero social (84 de 5250)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "62.29",
@@ -1934,7 +2082,8 @@
     "Titular 1": "Oviedo, Alicia Nelida Dolores",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "9, 10, 11",
-    "Años": "2026, 2026, 2026"
+    "Años": "2026, 2026, 2026",
+    "Cantidad de meses que debe": 3
   },
   {
     "Codigo": "63.1",
@@ -1947,7 +2096,8 @@
     "Titular 1": "Urquiza, Juan Eduardo",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "8, 9, 10, 11",
-    "Años": "2026, 2026, 2026, 2026"
+    "Años": "2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 4
   },
   {
     "Codigo": "63.7",
@@ -1960,7 +2110,8 @@
     "Titular 1": "Torres, Solange Elisabeth",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "7, 8, 9, 10, 11",
-    "Años": "2026, 2026, 2026, 2026, 2026"
+    "Años": "2026, 2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 5
   },
   {
     "Codigo": "63.11",
@@ -1973,7 +2124,8 @@
     "Titular 1": "Vitetta, Maria Soledad",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "10, 11",
-    "Años": "2026, 2026"
+    "Años": "2026, 2026",
+    "Cantidad de meses que debe": 2
   },
   {
     "Codigo": "63.14",
@@ -1986,7 +2138,8 @@
     "Titular 1": "De Zan, Juan Pablo",
     "Plan Seleccionado": "5. Plan estándar B (63 de 9500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "63.15",
@@ -1999,7 +2152,8 @@
     "Titular 1": "Ladron de Guevara, Lourdes Rosana",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "63.17",
@@ -2012,7 +2166,8 @@
     "Titular 1": "Godoy, Lucia Beatriz",
     "Plan Seleccionado": "6. Plan estándar C (42 de 13.500)",
     "Meses que debe (separar con coma \",\")": "9, 10, 11",
-    "Años": "2026, 2026, 2026"
+    "Años": "2026, 2026, 2026",
+    "Cantidad de meses que debe": 3
   },
   {
     "Codigo": "63.18",
@@ -2025,7 +2180,8 @@
     "Titular 1": "Zink, Sergio Adrian",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "10, 11",
-    "Años": "2026, 2026"
+    "Años": "2026, 2026",
+    "Cantidad de meses que debe": 2
   },
   {
     "Codigo": "63.19",
@@ -2038,7 +2194,8 @@
     "Titular 1": "Zaratiegui, Mariano Oscar ",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "6, 7, 8, 9, 10, 11",
-    "Años": "2026, 2026, 2026, 2026, 2026, 2026"
+    "Años": "2026, 2026, 2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 6
   },
   {
     "Codigo": "63.21",
@@ -2051,7 +2208,8 @@
     "Titular 1": "Mirenzi, Natalia Gisela",
     "Plan Seleccionado": "6. Plan estándar C (42 de 13.500)",
     "Meses que debe (separar con coma \",\")": "8, 9, 10",
-    "Años": "2026, 2026, 2026"
+    "Años": "2026, 2026, 2026",
+    "Cantidad de meses que debe": 3
   },
   {
     "Codigo": "63.30",
@@ -2064,7 +2222,8 @@
     "Titular 1": "Menazzi Baldini Maria Lara",
     "Plan Seleccionado": "5. Plan estándar B (63 de 9500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "63.31",
@@ -2077,7 +2236,8 @@
     "Titular 1": " De La Cruz, Jose Fabian",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "64.11",
@@ -2090,7 +2250,8 @@
     "Titular 1": "Villanueva, Veronica Vanesa",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "3, 4, 5, 6, 7, 8, 9, 10, 11",
-    "Años": "2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026"
+    "Años": "2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 9
   },
   {
     "Codigo": "64.13",
@@ -2103,7 +2264,8 @@
     "Titular 1": "Galvez, Natalia Soledad",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "64.14",
@@ -2116,7 +2278,8 @@
     "Titular 1": "Ponce, Eliser",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "64.19",
@@ -2129,7 +2292,8 @@
     "Titular 1": "Cabulis, Juan Carlos",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "64.24",
@@ -2142,7 +2306,8 @@
     "Titular 1": "Campos, Dario Alejandro",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "65.1",
@@ -2155,7 +2320,8 @@
     "Titular 1": "Offidani, Nadia Soledad",
     "Plan Seleccionado": "5. Plan estándar B (63 de 9500)",
     "Meses que debe (separar con coma \",\")": "7, 8, 9, 10, 11",
-    "Años": "2026, 2026, 2026, 2026, 2026"
+    "Años": "2026, 2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 5
   },
   {
     "Codigo": "65.5",
@@ -2168,7 +2334,8 @@
     "Titular 1": "Ruatti, Jimena Soledad",
     "Plan Seleccionado": "6. Plan estándar C (42 de 13.500)",
     "Meses que debe (separar con coma \",\")": "9, 10, 11",
-    "Años": "2026, 2026, 2026"
+    "Años": "2026, 2026, 2026",
+    "Cantidad de meses que debe": 3
   },
   {
     "Codigo": "65.8",
@@ -2181,7 +2348,8 @@
     "Titular 1": "Diaz, Martin Argentino",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "10",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "65.22",
@@ -2194,7 +2362,8 @@
     "Titular 1": " Diaz, Julio Rene ",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "2, 3, 4, 5, 7, 8, 9, 11",
-    "Años": "2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026"
+    "Años": "2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 8
   },
   {
     "Codigo": "66.10",
@@ -2207,7 +2376,8 @@
     "Titular 1": "Ramos, Carla Julia Griselda",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "9, 10, 11",
-    "Años": "2026, 2026, 2026"
+    "Años": "2026, 2026, 2026",
+    "Cantidad de meses que debe": 3
   },
   {
     "Codigo": "66.14",
@@ -2220,7 +2390,8 @@
     "Titular 1": "Rizzi, Miguel",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "10, 11",
-    "Años": "2026, 2026"
+    "Años": "2026, 2026",
+    "Cantidad de meses que debe": 2
   },
   {
     "Codigo": "66.26",
@@ -2233,7 +2404,8 @@
     "Titular 1": "Ruatti, Roberto Hector ",
     "Plan Seleccionado": "6. Plan estándar C (42 de 13.500)",
     "Meses que debe (separar con coma \",\")": "10, 11",
-    "Años": "2026, 2026"
+    "Años": "2026, 2026",
+    "Cantidad de meses que debe": 2
   },
   {
     "Codigo": "67.9",
@@ -2246,7 +2418,8 @@
     "Titular 1": "Lanfranco, Jorge Hernan",
     "Plan Seleccionado": "3. 50% Pago adelantado B (50% y de 84 de 3.750)",
     "Meses que debe (separar con coma \",\")": "10",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "67.10",
@@ -2259,7 +2432,8 @@
     "Titular 1": "Gacitua, Maria Elisa",
     "Plan Seleccionado": "7. Plan recupero social (84 de 5250)",
     "Meses que debe (separar con coma \",\")": "4",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "67.19",
@@ -2272,7 +2446,8 @@
     "Titular 1": "Gasparini, Luciano Javier",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "67.20",
@@ -2285,7 +2460,8 @@
     "Titular 1": "Peña Velazquez, Luzmila",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "7, 8, 9, 10, 11",
-    "Años": "2026, 2026, 2026, 2026, 2026"
+    "Años": "2026, 2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 5
   },
   {
     "Codigo": "88.5",
@@ -2298,7 +2474,8 @@
     "Titular 1": "Matias Ezequiel Medina",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "9, 10, 11",
-    "Años": "2026, 2026, 2026"
+    "Años": "2026, 2026, 2026",
+    "Cantidad de meses que debe": 3
   },
   {
     "Codigo": "88.10",
@@ -2311,7 +2488,8 @@
     "Titular 1": "Gorman, Gabriela Paola",
     "Plan Seleccionado": "10. Pago adelantado 5% de 98.407 (36 cuotas de 51.937,14)",
     "Meses que debe (separar con coma \",\")": "10, 11, 12, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11",
-    "Años": "2025, 2025, 2025, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026"
+    "Años": "2025, 2025, 2025, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 14
   },
   {
     "Codigo": "88.14",
@@ -2324,7 +2502,8 @@
     "Titular 1": "Nolazco, Evelyn",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "88.24",
@@ -2337,7 +2516,8 @@
     "Titular 1": "Iriarte, Maria del carmen",
     "Plan Seleccionado": "7. Plan recupero social (84 de 5250)",
     "Meses que debe (separar con coma \",\")": "8, 9, 10, 11",
-    "Años": "2026, 2026, 2026, 2026"
+    "Años": "2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 4
   },
   {
     "Codigo": "89.7",
@@ -2350,7 +2530,8 @@
     "Titular 1": "Ibañez, Andrea Lorena",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "89.9",
@@ -2363,7 +2544,8 @@
     "Titular 1": "Ibañez, Christian Adrian",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "89.19",
@@ -2376,7 +2558,8 @@
     "Titular 1": "Ayala Patricio Fernando",
     "Plan Seleccionado": "5. Plan estándar B (63 de 9500)",
     "Meses que debe (separar con coma \",\")": "10, 11",
-    "Años": "2026, 2026"
+    "Años": "2026, 2026",
+    "Cantidad de meses que debe": 2
   },
   {
     "Codigo": "89.23",
@@ -2389,7 +2572,8 @@
     "Titular 1": "Navarro, Maria de los Angeles",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "89.26",
@@ -2402,7 +2586,8 @@
     "Titular 1": "Mindici, Horacio Armando",
     "Plan Seleccionado": "6. Plan estándar C (42 de 13.500)",
     "Meses que debe (separar con coma \",\")": "9, 11",
-    "Años": "2026, 2026"
+    "Años": "2026, 2026",
+    "Cantidad de meses que debe": 2
   },
   {
     "Codigo": "89.30",
@@ -2415,7 +2600,8 @@
     "Titular 1": "Veron, Alexis Daniel",
     "Plan Seleccionado": "8. Plan estandar B (24 de 82.000)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "89.32",
@@ -2428,7 +2614,8 @@
     "Titular 1": "Tromba Sandra Fabiana",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "79.2",
@@ -2441,7 +2628,8 @@
     "Titular 1": "Do, Ana Maria",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "79.8",
@@ -2454,7 +2642,8 @@
     "Titular 1": "Piter, Aldana Tamara",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "79.10",
@@ -2467,7 +2656,8 @@
     "Titular 1": "Di Petta, Ayelen Xoana",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 4, 5, 6, 7, 8, 9, 10, 11",
-    "Años": "2025, 2025, 2025, 2025, 2025, 2025, 2025, 2025, 2025, 2025, 2025, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026"
+    "Años": "2025, 2025, 2025, 2025, 2025, 2025, 2025, 2025, 2025, 2025, 2025, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 19
   },
   {
     "Codigo": "79.11",
@@ -2480,7 +2670,8 @@
     "Titular 1": "Naranjo, Sandra Elizabeth",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "8, 9, 10, 11",
-    "Años": "2026, 2026, 2026, 2026"
+    "Años": "2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 4
   },
   {
     "Codigo": "79.13",
@@ -2493,7 +2684,8 @@
     "Titular 1": "Lera, Eliana Maria",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "79.26",
@@ -2506,7 +2698,8 @@
     "Titular 1": "Ricciardelli, Monica Noemi",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "9, 10, 11",
-    "Años": "2026, 2026, 2026"
+    "Años": "2026, 2026, 2026",
+    "Cantidad de meses que debe": 3
   },
   {
     "Codigo": "79.29",
@@ -2519,7 +2712,8 @@
     "Titular 1": "Pires Barracosa, Elida Rita",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "6, 7",
-    "Años": "2026, 2026"
+    "Años": "2026, 2026",
+    "Cantidad de meses que debe": 2
   },
   {
     "Codigo": "79.32",
@@ -2532,7 +2726,8 @@
     "Titular 1": "Paz, Gustavo Mariano",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "9, 10, 11",
-    "Años": "2026, 2026, 2026"
+    "Años": "2026, 2026, 2026",
+    "Cantidad de meses que debe": 3
   },
   {
     "Codigo": "80.5",
@@ -2545,7 +2740,8 @@
     "Titular 1": "Mendez, Vicente Oscar",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2024"
+    "Años": "2024",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "80.7",
@@ -2558,7 +2754,8 @@
     "Titular 1": "Lopez, Sergio Gabriel ",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "10, 11",
-    "Años": "2026, 2026"
+    "Años": "2026, 2026",
+    "Cantidad de meses que debe": 2
   },
   {
     "Codigo": "80.9",
@@ -2571,7 +2768,8 @@
     "Titular 1": "Casagrande, Andres Augusto",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "4, 5, 6, 7, 8, 9, 10, 11",
-    "Años": "2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026"
+    "Años": "2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 8
   },
   {
     "Codigo": "80.15",
@@ -2584,7 +2782,8 @@
     "Titular 1": "Salguero, Julio Alberto",
     "Plan Seleccionado": "5. Plan estándar B (63 de 9500)",
     "Meses que debe (separar con coma \",\")": "10, 11",
-    "Años": "2026, 2026"
+    "Años": "2026, 2026",
+    "Cantidad de meses que debe": 2
   },
   {
     "Codigo": "80.17",
@@ -2597,7 +2796,8 @@
     "Titular 1": "Astudillo, Teresita del Valle",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "80.20",
@@ -2610,7 +2810,8 @@
     "Titular 1": "Perruci, Carlos Luciano",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "6, 7, 8, 9, 10, 11",
-    "Años": "2026, 2026, 2026, 2026, 2026, 2026"
+    "Años": "2026, 2026, 2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 6
   },
   {
     "Codigo": "80.22",
@@ -2623,7 +2824,8 @@
     "Titular 1": "Gonzalez, Magali Natalia",
     "Plan Seleccionado": "5. Plan estándar B (63 de 9500)",
     "Meses que debe (separar con coma \",\")": "10, 11",
-    "Años": "2026, 2026"
+    "Años": "2026, 2026",
+    "Cantidad de meses que debe": 2
   },
   {
     "Codigo": "80.29",
@@ -2636,7 +2838,8 @@
     "Titular 1": "De Cesare, Gustavo Fabián",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "7, 8, 9, 10, 11",
-    "Años": "2026, 2026, 2026, 2026, 2026"
+    "Años": "2026, 2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 5
   },
   {
     "Codigo": "80.30",
@@ -2649,7 +2852,8 @@
     "Titular 1": "Carrot, Paula Natalia",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "9, 10, 11",
-    "Años": "2026, 2026, 2026"
+    "Años": "2026, 2026, 2026",
+    "Cantidad de meses que debe": 3
   },
   {
     "Codigo": "81.5",
@@ -2662,7 +2866,8 @@
     "Titular 1": "Paz, Agustina Magali",
     "Plan Seleccionado": "6. Plan estándar C (42 de 13.500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "81.9",
@@ -2675,7 +2880,8 @@
     "Titular 1": "Lujan, Maria Carolina",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "6",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "81.12",
@@ -2688,7 +2894,8 @@
     "Titular 1": "Zevallos, Gonzalo Nicolas",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "7",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "81.14",
@@ -2701,7 +2908,8 @@
     "Titular 1": "Mira Gadea, Ruben Estalin",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "81.15",
@@ -2714,7 +2922,8 @@
     "Titular 1": "Noms, Guillermo Cesar",
     "Plan Seleccionado": "10. Pago adelantado 5% de 98.407 (36 cuotas de 51.937,14)",
     "Meses que debe (separar con coma \",\")": "8, 9, 10, 11",
-    "Años": "2026, 2026, 2026, 2026"
+    "Años": "2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 4
   },
   {
     "Codigo": "81.17",
@@ -2727,7 +2936,8 @@
     "Titular 1": "Bejar, Walter Horacio",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "9, 10, 11",
-    "Años": "2026, 2026, 2026"
+    "Años": "2026, 2026, 2026",
+    "Cantidad de meses que debe": 3
   },
   {
     "Codigo": "81.18",
@@ -2740,7 +2950,8 @@
     "Titular 1": "Andrusyszyn, Jorge Pedro",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "81.28",
@@ -2753,7 +2964,8 @@
     "Titular 1": "Lencina, Natanael",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "9, 10, 11",
-    "Años": "2026, 2026, 2026"
+    "Años": "2026, 2026, 2026",
+    "Cantidad de meses que debe": 3
   },
   {
     "Codigo": "81.29",
@@ -2766,7 +2978,8 @@
     "Titular 1": "Bidart, Pablo Javier",
     "Plan Seleccionado": "6. Plan estándar C (42 de 13.500)",
     "Meses que debe (separar con coma \",\")": "10, 11, 12, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10",
-    "Años": "2025, 2025, 2025, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026"
+    "Años": "2025, 2025, 2025, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 13
   },
   {
     "Codigo": "81.30",
@@ -2779,7 +2992,8 @@
     "Titular 1": " Plencovich, Romina Jimena",
     "Plan Seleccionado": "6. Plan estándar C (42 de 13.500)",
     "Meses que debe (separar con coma \",\")": "10, 11, 12, 3, 4, 5, 6, 7, 8, 9, 10, 11",
-    "Años": "2025, 2025, 2025, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026"
+    "Años": "2025, 2025, 2025, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 12
   },
   {
     "Codigo": "82.26",
@@ -2792,7 +3006,8 @@
     "Titular 1": "Ayala, Miguel Angel",
     "Plan Seleccionado": "5. Plan estándar B (63 de 9500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "83.1",
@@ -2805,7 +3020,8 @@
     "Titular 1": "Palmieri, Flavia Lorena",
     "Plan Seleccionado": "7. Plan recupero social (84 de 5250)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "83.2",
@@ -2818,7 +3034,8 @@
     "Titular 1": "Paz, Martha Gisela",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "83.9",
@@ -2831,7 +3048,8 @@
     "Titular 1": "Sica, Norberto Carlos ",
     "Plan Seleccionado": "5. Plan estándar B (63 de 9500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "83.14",
@@ -2844,7 +3062,8 @@
     "Titular 1": "Arevalo, Viviana Noemí",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "83.19",
@@ -2857,7 +3076,8 @@
     "Titular 1": "Papa, Valentina Sofia",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "9, 10, 11",
-    "Años": "2026, 2026, 2026"
+    "Años": "2026, 2026, 2026",
+    "Cantidad de meses que debe": 3
   },
   {
     "Codigo": "83.21",
@@ -2870,7 +3090,8 @@
     "Titular 1": "Alvarez, Carlos  Alberto",
     "Plan Seleccionado": "5. Plan estándar B (63 de 9500)",
     "Meses que debe (separar con coma \",\")": "9, 10, 11",
-    "Años": "2026, 2026, 2026"
+    "Años": "2026, 2026, 2026",
+    "Cantidad de meses que debe": 3
   },
   {
     "Codigo": "83.23",
@@ -2883,7 +3104,8 @@
     "Titular 1": "Schittner, Eric German Eduardo",
     "Plan Seleccionado": "",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "83.24",
@@ -2896,7 +3118,8 @@
     "Titular 1": "Lopez, Lorena Vanesa",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "83.26",
@@ -2909,7 +3132,8 @@
     "Titular 1": "Sansone, Fabriccio Maximiliano",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "84.3",
@@ -2922,7 +3146,8 @@
     "Titular 1": "Vieytes, Nicolas Luis",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "84.11",
@@ -2935,7 +3160,8 @@
     "Titular 1": "Sanchez, Laura Maricel",
     "Plan Seleccionado": "8. Plan estandar B (24 de 82.000)",
     "Meses que debe (separar con coma \",\")": "8, 9",
-    "Años": "2026, 2026"
+    "Años": "2026, 2026",
+    "Cantidad de meses que debe": 2
   },
   {
     "Codigo": "84.16",
@@ -2948,7 +3174,8 @@
     "Titular 1": "De la Esperanza, Melisa Graciela",
     "Plan Seleccionado": "5. Plan estándar B (63 de 9500)",
     "Meses que debe (separar con coma \",\")": "10",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "84.23",
@@ -2961,7 +3188,8 @@
     "Titular 1": "Zanelli, Viviana Amanda",
     "Plan Seleccionado": "6. Plan estándar C (42 de 13.500)",
     "Meses que debe (separar con coma \",\")": "10, 11",
-    "Años": "2026, 2026"
+    "Años": "2026, 2026",
+    "Cantidad de meses que debe": 2
   },
   {
     "Codigo": "84.25",
@@ -2974,7 +3202,8 @@
     "Titular 1": "Carro, Cecilia Lorena",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "84.26",
@@ -2987,7 +3216,8 @@
     "Titular 1": "Landart, Pablo Enrique",
     "Plan Seleccionado": "7. Plan recupero social (84 de 5250)",
     "Meses que debe (separar con coma \",\")": "10, 11",
-    "Años": "2026, 2026"
+    "Años": "2026, 2026",
+    "Cantidad de meses que debe": 2
   },
   {
     "Codigo": "84.27",
@@ -3000,7 +3230,8 @@
     "Titular 1": "Torrejon, Jesica Beatriz",
     "Plan Seleccionado": "7. Plan recupero social (84 de 5250)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "75.3",
@@ -3013,7 +3244,8 @@
     "Titular 1": "Congiu, Olga del Valle",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "10, 11",
-    "Años": "2026, 2026"
+    "Años": "2026, 2026",
+    "Cantidad de meses que debe": 2
   },
   {
     "Codigo": "75.13",
@@ -3026,7 +3258,8 @@
     "Titular 1": "Ricciardelli, Veronica Alicia",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "75.22",
@@ -3039,7 +3272,8 @@
     "Titular 1": "Piriz, Andres Humberto",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "75.25",
@@ -3052,7 +3286,8 @@
     "Titular 1": "Corbo, Jesica Romina",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "7, 8, 9, 10, 11",
-    "Años": "2026, 2026, 2026, 2026, 2026"
+    "Años": "2026, 2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 5
   },
   {
     "Codigo": "75.29",
@@ -3065,7 +3300,8 @@
     "Titular 1": "Salaberry, Betiana",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "78.1",
@@ -3078,7 +3314,8 @@
     "Titular 1": "Alonso, Martín Guido",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "10, 11",
-    "Años": "2026, 2026"
+    "Años": "2026, 2026",
+    "Cantidad de meses que debe": 2
   },
   {
     "Codigo": "78.5",
@@ -3091,7 +3328,8 @@
     "Titular 1": "Cavicchia, Roberto Alejandro",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "10, 11",
-    "Años": "2026, 2026"
+    "Años": "2026, 2026",
+    "Cantidad de meses que debe": 2
   },
   {
     "Codigo": "78.6",
@@ -3104,7 +3342,8 @@
     "Titular 1": "Castillo, Cintia Mariela",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "78.9",
@@ -3117,7 +3356,8 @@
     "Titular 1": "Porcopio, Cristian Javier",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "78.10",
@@ -3130,7 +3370,8 @@
     "Titular 1": "Magnacca, Nancy Judith",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "78.21",
@@ -3143,7 +3384,8 @@
     "Titular 1": "Nieto, Ruben Alejandro",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "78.25",
@@ -3156,7 +3398,8 @@
     "Titular 1": "Bringas, Julieta Soledad",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "10",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "85.13",
@@ -3169,7 +3412,8 @@
     "Titular 1": "Vega, Yesica Edith ",
     "Plan Seleccionado": "6. Plan estándar C (42 de 13.500)",
     "Meses que debe (separar con coma \",\")": "9, 10, 11, 12, 1",
-    "Años": "2025, 2025, 2025, 2025, 2026"
+    "Años": "2025, 2025, 2025, 2025, 2026",
+    "Cantidad de meses que debe": 5
   },
   {
     "Codigo": "85.20",
@@ -3182,7 +3426,8 @@
     "Titular 1": " Ponce Suazo, Maria Antonieta",
     "Plan Seleccionado": "6. Plan estándar C (42 de 13.500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "85.25",
@@ -3195,7 +3440,8 @@
     "Titular 1": "Herrera, Karina Lorena",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "10, 11",
-    "Años": "2026, 2026"
+    "Años": "2026, 2026",
+    "Cantidad de meses que debe": 2
   },
   {
     "Codigo": "86.2",
@@ -3208,7 +3454,8 @@
     "Titular 1": "Cuevas, Rocio Denise ",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "6, 7, 8, 9, 10, 11",
-    "Años": "2026, 2026, 2026, 2026, 2026, 2026"
+    "Años": "2026, 2026, 2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 6
   },
   {
     "Codigo": "86.4",
@@ -3221,7 +3468,8 @@
     "Titular 1": "Ripoll, Claudia Patricia",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "86.13",
@@ -3234,7 +3482,8 @@
     "Titular 1": "Romero, Anibal Ruben",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "8, 9, 10, 11",
-    "Años": "2026, 2026, 2026, 2026"
+    "Años": "2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 4
   },
   {
     "Codigo": "86.16",
@@ -3247,7 +3496,8 @@
     "Titular 1": "Acuña, Monica Analia",
     "Plan Seleccionado": "10. Pago adelantado 5% de 98.407 (36 cuotas de 51.937,14)",
     "Meses que debe (separar con coma \",\")": "4, 5, 6, 7, 8, 9, 10, 11, 12, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11",
-    "Años": "2025, 2025, 2025, 2025, 2025, 2025, 2025, 2025, 2025, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026"
+    "Años": "2025, 2025, 2025, 2025, 2025, 2025, 2025, 2025, 2025, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 20
   },
   {
     "Codigo": "86.21",
@@ -3260,7 +3510,8 @@
     "Titular 1": "Galvez Carolina Alejandra",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "8, 9, 10, 11",
-    "Años": "2026, 2026, 2026, 2026"
+    "Años": "2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 4
   },
   {
     "Codigo": "86.23",
@@ -3273,7 +3524,8 @@
     "Titular 1": "Cesario, Maximiliano  Fabian",
     "Plan Seleccionado": "5. Plan estándar B (63 de 9500)",
     "Meses que debe (separar con coma \",\")": "9, 10, 11",
-    "Años": "2026, 2026, 2026"
+    "Años": "2026, 2026, 2026",
+    "Cantidad de meses que debe": 3
   },
   {
     "Codigo": "86.28",
@@ -3286,7 +3538,8 @@
     "Titular 1": "Maiale Diaz, Marina Sol",
     "Plan Seleccionado": "5. Plan estándar B (63 de 9500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "87.1",
@@ -3299,7 +3552,8 @@
     "Titular 1": "Ponce, Gaston Alejandro",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "87.7",
@@ -3312,7 +3566,8 @@
     "Titular 1": "Manchart, Jesica Solange",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "6, 7, 8, 9, 10, 11",
-    "Años": "2026, 2026, 2026, 2026, 2026, 2026"
+    "Años": "2026, 2026, 2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 6
   },
   {
     "Codigo": "87.8",
@@ -3325,7 +3580,8 @@
     "Titular 1": "Rodriguez, Cintia Veronica",
     "Plan Seleccionado": "6. Plan estándar C (42 de 13.500)",
     "Meses que debe (separar con coma \",\")": "1, 2, 3, 4",
-    "Años": "2026, 2026, 2026, 2026"
+    "Años": "2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 4
   },
   {
     "Codigo": "87.11",
@@ -3338,7 +3594,8 @@
     "Titular 1": "Palacio, Matias Nicolas",
     "Plan Seleccionado": "5. Plan estándar B (63 de 9500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "87.28",
@@ -3351,7 +3608,8 @@
     "Titular 1": "Rodriguez, Diego Martin",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "87.30",
@@ -3364,7 +3622,8 @@
     "Titular 1": "Garcia, Javier Pedro",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "87.32",
@@ -3377,7 +3636,8 @@
     "Titular 1": " Becharouch, Gisela Aixa",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "90.13",
@@ -3390,7 +3650,8 @@
     "Titular 1": "Reyes, José Leonardo",
     "Plan Seleccionado": "6. Plan estándar C (42 de 13.500)",
     "Meses que debe (separar con coma \",\")": "10, 11, 12, 1, 2, 3, 4, 5, 6, 7, 8",
-    "Años": "2025, 2025, 2025, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026"
+    "Años": "2025, 2025, 2025, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 11
   },
   {
     "Codigo": "90.14",
@@ -3403,7 +3664,8 @@
     "Titular 1": "Noguera, Leandro Emilio",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "90.19",
@@ -3416,7 +3678,8 @@
     "Titular 1": "Candanedo, Aldo Gaston ",
     "Plan Seleccionado": "6. Plan estándar C (42 de 13.500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "90.30",
@@ -3429,7 +3692,8 @@
     "Titular 1": "Stranieri, Facundo Ezequiel",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "90.32",
@@ -3442,7 +3706,8 @@
     "Titular 1": "Rodriguez, Miguel Angel",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "10, 11",
-    "Años": "2026, 2026"
+    "Años": "2026, 2026",
+    "Cantidad de meses que debe": 2
   },
   {
     "Codigo": "91.13",
@@ -3455,7 +3720,8 @@
     "Titular 1": "Fino, Marcelo Adrian",
     "Plan Seleccionado": "5. Plan estándar B (63 de 9500)",
     "Meses que debe (separar con coma \",\")": "10, 11",
-    "Años": "2026, 2026"
+    "Años": "2026, 2026",
+    "Cantidad de meses que debe": 2
   },
   {
     "Codigo": "91.18",
@@ -3468,7 +3734,8 @@
     "Titular 1": "Faraci, Carina Cecilia",
     "Plan Seleccionado": "5. Plan estándar B (63 de 9500)",
     "Meses que debe (separar con coma \",\")": "7, 8, 9, 10, 11",
-    "Años": "2026, 2026, 2026, 2026, 2026"
+    "Años": "2026, 2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 5
   },
   {
     "Codigo": "91.24",
@@ -3481,7 +3748,8 @@
     "Titular 1": "Serafini, Gaston Emanuel",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "10, 11",
-    "Años": "2026, 2026"
+    "Años": "2026, 2026",
+    "Cantidad de meses que debe": 2
   },
   {
     "Codigo": "92.7",
@@ -3494,7 +3762,8 @@
     "Titular 1": "Iarussi, Melisa Anabel",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "10, 11",
-    "Años": "2026, 2026"
+    "Años": "2026, 2026",
+    "Cantidad de meses que debe": 2
   },
   {
     "Codigo": "92.9",
@@ -3507,7 +3776,8 @@
     "Titular 1": "Toni, Beatriz Marina ",
     "Plan Seleccionado": "5. Plan estándar B (63 de 9500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "92.10",
@@ -3520,7 +3790,8 @@
     "Titular 1": "Dieni, Silvia Ines",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "92.17",
@@ -3533,7 +3804,8 @@
     "Titular 1": "Farre, Nicolas Eduardo",
     "Plan Seleccionado": "6. Plan estándar C (42 de 13.500)",
     "Meses que debe (separar con coma \",\")": "1",
-    "Años": "2025"
+    "Años": "2025",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "92.27",
@@ -3546,7 +3818,8 @@
     "Titular 1": "Malfatti, Pablo Sebastian",
     "Plan Seleccionado": "6. Plan estándar C (42 de 13.500)",
     "Meses que debe (separar con coma \",\")": "10",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "92.32",
@@ -3559,7 +3832,8 @@
     "Titular 1": "Fardella, Elisa Gabriela",
     "Plan Seleccionado": "5. Plan estándar B (63 de 9500)",
     "Meses que debe (separar con coma \",\")": "10, 11",
-    "Años": "2026, 2026"
+    "Años": "2026, 2026",
+    "Cantidad de meses que debe": 2
   },
   {
     "Codigo": "93.6",
@@ -3572,7 +3846,8 @@
     "Titular 1": "Perez, Alejandra Noemi",
     "Plan Seleccionado": "5. Plan estándar B (63 de 9500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "93.10",
@@ -3585,7 +3860,8 @@
     "Titular 1": "Laprovitera, Carolina Jeanette",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "93.11",
@@ -3598,7 +3874,8 @@
     "Titular 1": "Schiffer, Juan Agustin",
     "Plan Seleccionado": "5. Plan estándar B (63 de 9500)",
     "Meses que debe (separar con coma \",\")": "10",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "93.15",
@@ -3611,7 +3888,8 @@
     "Titular 1": "Barrera, Gerardo Horacio",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "4, 5, 6, 7, 8, 9, 10, 11",
-    "Años": "2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026"
+    "Años": "2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 8
   },
   {
     "Codigo": "93.18",
@@ -3624,7 +3902,8 @@
     "Titular 1": "Gomez Virardi, Gaston Maximiliano ",
     "Plan Seleccionado": "8. Plan estandar B (24 de 82.000)",
     "Meses que debe (separar con coma \",\")": "3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11",
-    "Años": "2025, 2025, 2025, 2025, 2025, 2025, 2025, 2025, 2025, 2025, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026"
+    "Años": "2025, 2025, 2025, 2025, 2025, 2025, 2025, 2025, 2025, 2025, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 21
   },
   {
     "Codigo": "93.24",
@@ -3637,7 +3916,8 @@
     "Titular 1": "Galati, Maria Veronica",
     "Plan Seleccionado": "10. Pago adelantado 5% de 98.407 (36 cuotas de 51.937,14)",
     "Meses que debe (separar con coma \",\")": "2, 3, 4, 5, 6, 7, 8, 9, 10, 11",
-    "Años": "2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026"
+    "Años": "2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 10
   },
   {
     "Codigo": "94.3",
@@ -3650,7 +3930,8 @@
     "Titular 1": "Lopez Braun, Nicolás Germán",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "8, 9, 10, 11",
-    "Años": "2026, 2026, 2026, 2026"
+    "Años": "2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 4
   },
   {
     "Codigo": "94.4",
@@ -3663,7 +3944,8 @@
     "Titular 1": "Vaccaro, Diego Alejandro",
     "Plan Seleccionado": "5. Plan estándar B (63 de 9500)",
     "Meses que debe (separar con coma \",\")": "10",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "94.5",
@@ -3676,7 +3958,8 @@
     "Titular 1": "Garello, Marcela Monica",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "94.7",
@@ -3689,7 +3972,8 @@
     "Titular 1": "Molla, Andrea Viviana",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "94.9",
@@ -3702,7 +3986,8 @@
     "Titular 1": "Falcone, Ayelen Daiana",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "94.12",
@@ -3715,7 +4000,8 @@
     "Titular 1": "Bella Miguel Martin",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "94.14",
@@ -3728,7 +4014,8 @@
     "Titular 1": "Pupelis, Monica Maria Alejandra",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "94.16",
@@ -3741,7 +4028,8 @@
     "Titular 1": "Sansone, Alejandro Augusto",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "94.19",
@@ -3754,7 +4042,8 @@
     "Titular 1": "Jaurena, Walter Adrian",
     "Plan Seleccionado": "5. Plan estándar B (63 de 9500)",
     "Meses que debe (separar con coma \",\")": "9, 10, 11",
-    "Años": "2026, 2026, 2026"
+    "Años": "2026, 2026, 2026",
+    "Cantidad de meses que debe": 3
   },
   {
     "Codigo": "94.23",
@@ -3767,7 +4056,8 @@
     "Titular 1": "Rocchio, Alejandro Gabriel",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "94.27",
@@ -3780,7 +4070,8 @@
     "Titular 1": "Molla, Alejandro Martin",
     "Plan Seleccionado": "10. Pago adelantado 5% de 98.407 (36 cuotas de 51.937,14)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "99.4",
@@ -3793,7 +4084,8 @@
     "Titular 1": "Andrade, Claudio Daniel ",
     "Plan Seleccionado": "5. Plan estándar B (63 de 9500)",
     "Meses que debe (separar con coma \",\")": "8, 9, 10, 11",
-    "Años": "2026, 2026, 2026, 2026"
+    "Años": "2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 4
   },
   {
     "Codigo": "99.23",
@@ -3806,7 +4098,8 @@
     "Titular 1": "Tosoratti, Maria Paula",
     "Plan Seleccionado": "5. Plan estándar B (63 de 9500)",
     "Meses que debe (separar con coma \",\")": "10, 11",
-    "Años": "2026, 2026"
+    "Años": "2026, 2026",
+    "Cantidad de meses que debe": 2
   },
   {
     "Codigo": "99.29",
@@ -3819,7 +4112,8 @@
     "Titular 1": "Monassa, Gerardo Fabian",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "95.1",
@@ -3832,7 +4126,8 @@
     "Titular 1": "Vandecaveye, Carlos Dario",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "10, 11",
-    "Años": "2026, 2026"
+    "Años": "2026, 2026",
+    "Cantidad de meses que debe": 2
   },
   {
     "Codigo": "95.6",
@@ -3845,7 +4140,8 @@
     "Titular 1": "Tapponier, Luis Enrique",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "95.13",
@@ -3858,7 +4154,8 @@
     "Titular 1": "Baulies, Betiana Veronica",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "7, 8, 9, 10, 11",
-    "Años": "2026, 2026, 2026, 2026, 2026"
+    "Años": "2026, 2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 5
   },
   {
     "Codigo": "95.14",
@@ -3871,7 +4168,8 @@
     "Titular 1": "Lucero, Juan Carlos",
     "Plan Seleccionado": "10. Pago adelantado 5% de 98.407 (36 cuotas de 51.937,14)",
     "Meses que debe (separar con coma \",\")": "2, 3, 6, 8, 11",
-    "Años": "2026, 2026, 2026, 2026, 2026"
+    "Años": "2026, 2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 5
   },
   {
     "Codigo": "95.15",
@@ -3884,7 +4182,8 @@
     "Titular 1": " Barrera, Gabriela Lorena ",
     "Plan Seleccionado": "3. 50% Pago adelantado B (50% y de 84 de 3.750)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "95.18",
@@ -3897,7 +4196,8 @@
     "Titular 1": "Gonzalez, Micaela Azul",
     "Plan Seleccionado": "8. Plan estandar B (24 de 82.000)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "95.20",
@@ -3910,7 +4210,8 @@
     "Titular 1": "Criscione, Marcelo",
     "Plan Seleccionado": "5. Plan estándar B (63 de 9500)",
     "Meses que debe (separar con coma \",\")": "8, 9, 10",
-    "Años": "2026, 2026, 2026"
+    "Años": "2026, 2026, 2026",
+    "Cantidad de meses que debe": 3
   },
   {
     "Codigo": "95.23",
@@ -3923,7 +4224,8 @@
     "Titular 1": "Roa, Victoria Paola",
     "Plan Seleccionado": "5. Plan estándar B (63 de 9500)",
     "Meses que debe (separar con coma \",\")": "10, 11",
-    "Años": "2025, 2026"
+    "Años": "2025, 2026",
+    "Cantidad de meses que debe": 2
   },
   {
     "Codigo": "95.27",
@@ -3936,7 +4238,8 @@
     "Titular 1": "Montero, Maria Eugenia",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "5, 6, 7, 8, 9, 10, 11",
-    "Años": "2026, 2026, 2026, 2026, 2026, 2026, 2026"
+    "Años": "2026, 2026, 2026, 2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 7
   },
   {
     "Codigo": "96.19",
@@ -3949,7 +4252,8 @@
     "Titular 1": "Martin, Maria Paula",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "96.23",
@@ -3962,7 +4266,8 @@
     "Titular 1": "Hirsch,Walter",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "8, 10, 11",
-    "Años": "2025, 2026, 2026"
+    "Años": "2025, 2026, 2026",
+    "Cantidad de meses que debe": 3
   },
   {
     "Codigo": "96.24",
@@ -3975,7 +4280,8 @@
     "Titular 1": "Medico, Maria Gloria",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "9, 10, 11",
-    "Años": "2026, 2026, 2026"
+    "Años": "2026, 2026, 2026",
+    "Cantidad de meses que debe": 3
   },
   {
     "Codigo": "96.31",
@@ -3988,7 +4294,8 @@
     "Titular 1": "Quiroga, Pablo Damian",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "97.4",
@@ -4001,7 +4308,8 @@
     "Titular 1": "Petagna, Luis Gabriel",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "7, 8, 9, 10, 11",
-    "Años": "2026, 2026, 2026, 2026, 2026"
+    "Años": "2026, 2026, 2026, 2026, 2026",
+    "Cantidad de meses que debe": 5
   },
   {
     "Codigo": "97.5",
@@ -4014,7 +4322,8 @@
     "Titular 1": "Mendiburo, Nestor Daniel",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "10, 11",
-    "Años": "2026, 2026"
+    "Años": "2026, 2026",
+    "Cantidad de meses que debe": 2
   },
   {
     "Codigo": "97.10",
@@ -4027,7 +4336,8 @@
     "Titular 1": "Rodriguez, Juan Martin",
     "Plan Seleccionado": "8. Plan estandar B (24 de 82.000)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "97.14",
@@ -4040,7 +4350,8 @@
     "Titular 1": "Isola, Julia Mariana",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "10, 11",
-    "Años": "2026, 2026"
+    "Años": "2026, 2026",
+    "Cantidad de meses que debe": 2
   },
   {
     "Codigo": "97.23",
@@ -4053,7 +4364,8 @@
     "Titular 1": "Caraballo, Jonatan Andres",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "97.28",
@@ -4066,7 +4378,8 @@
     "Titular 1": "Lopez, Débora Rocio",
     "Plan Seleccionado": "4. Plan estándar A (84 de 7500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   },
   {
     "Codigo": "97.31",
@@ -4079,6 +4392,7 @@
     "Titular 1": "Saulo, Natalia",
     "Plan Seleccionado": "5. Plan estándar B (63 de 9500)",
     "Meses que debe (separar con coma \",\")": "11",
-    "Años": "2026"
+    "Años": "2026",
+    "Cantidad de meses que debe": 1
   }
 ]

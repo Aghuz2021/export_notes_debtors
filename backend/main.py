@@ -7,13 +7,12 @@ from fastapi.responses import HTMLResponse
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 import pandas as pd
+from fastapi import Form, HTTPException
+from fastapi.responses import HTMLResponse, FileResponse
 
-try:
-    from backend.pipeline.modelado import exportar_a_gold, modelar_datos
-    from backend.pipeline.notificaciones import generar_notificaciones_desde_json
-except ImportError:
-    from pipeline.modelado import exportar_a_gold, modelar_datos
-    from pipeline.notificaciones import generar_notificaciones_desde_json
+from backend.pipeline.modelado import exportar_a_gold, modelar_datos
+from backend.pipeline.notificaciones import generar_notificaciones_desde_json
+
 
 app = FastAPI(title="Export_notes_Debtors")
 
@@ -27,7 +26,7 @@ app.mount("/static", StaticFiles(directory=RUTA_FRONTEND), name="static")
 templates = Jinja2Templates(directory=RUTA_FRONTEND)
 
 
-def guardar_csv_en_uploads(contenido_bytes: bytes, nombre_archivo: str) -> str:
+def guardar_csv(contenido_bytes: bytes, nombre_archivo: str) -> str:
     """Guarda el CSV sucio directamente en la carpeta existente backend/data/."""
     if not os.path.isdir(RUTA_UPLOADS):
         raise FileNotFoundError(f"La carpeta destino no existe: {RUTA_UPLOADS}")
@@ -81,7 +80,7 @@ def cargar_csv(
         df_crudo = pd.read_csv(BytesIO(contenido_bytes))
 
         # 2. Guardar el archivo sucio en backend/data/
-        ruta_csv_sucio = guardar_csv_en_uploads(
+        ruta_csv_sucio = guardar_csv(
             contenido_bytes=contenido_bytes,
             nombre_archivo=nombre_seguro,
         )
@@ -123,47 +122,24 @@ def cargar_csv(
         context=contexto,
     )
 
-@app.post("/generar-notificaciones", response_class=HTMLResponse)
-def generar_notificaciones(
-    request: Request,
-    nombre_archivo: str = Form(...),
-) -> HTMLResponse:
-    """Lee el JSON de backend/data/gold/ y genera el PDF con las notificaciones."""
-    nombre_seguro = os.path.basename(nombre_archivo)
+@app.post("/generar-notificaciones")
+def generar_notificaciones(nombre_archivo: str = Form(...)):
     try:
-        resultado = generar_notificaciones_desde_json(nombre_base=nombre_seguro)
+        nombre_seguro = os.path.basename(nombre_archivo)
 
-        nombre_sin_ext = os.path.splitext(nombre_seguro)[0]
-        ruta_csv_gold = os.path.join(RUTA_UPLOADS, "gold", f"{nombre_sin_ext}.csv")
-        df_gold = pd.read_csv(ruta_csv_gold)
-
-        mensaje_exito = (
-            f"Se generaron {resultado['cantidad']} notificaciones en PDF con fecha "
-            f"{resultado['fecha_creacion']} en: {resultado['ruta_pdf']}"
+        resultado = generar_notificaciones_desde_json(
+            nombre_base=nombre_seguro
         )
 
-        contexto = {
-            "nombre_archivo": nombre_seguro,
-            "ruta_csv": ruta_csv_gold,
-            "filas": len(df_gold),
-            "columnas": list(df_gold.columns),
-            "registros": df_gold.fillna("").to_dict(orient="records"),
-            "pdf_generado": mensaje_exito,
-            "error": None,
-        }
-    except Exception as exc:
-        contexto = {
-            "nombre_archivo": nombre_seguro,
-            "ruta_csv": None,
-            "filas": 0,
-            "columnas": [],
-            "registros": [],
-            "pdf_generado": None,
-            "error": f"No se pudieron generar las notificaciones: {exc}",
-        }
+        return FileResponse(
+            path=resultado["ruta_pdf"],
+            media_type="application/pdf",
+            filename=resultado["nombre_pdf"],
+            content_disposition_type="attachment"
+        )
 
-    return templates.TemplateResponse(
-        request=request,
-        name="index.html",
-        context=contexto,
-    )
+    except Exception as e:
+        raise HTTPException(
+            status_code=500,
+            detail=f"Error al generar las notificaciones: {e}"
+        )

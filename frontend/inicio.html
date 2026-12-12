@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Automatización de Notificaciones | Dirección de Vivienda</title>
+    <!-- Carga de Tailwind CSS vía CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Fuente tipográfica Inter de Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        institucional: {
+                            900: '#0f172a', // Azul pizarra oscuro
+                            800: '#1e293b',
+                            700: '#1d4ed8', // Azul corporativo principal
+                            600: '#2563eb',
+                            50:  '#eff6ff',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased flex flex-col min-h-screen">
+
+    <!-- =====================================================================
+         1. HEADER INSTITUCIONAL
+         ===================================================================== -->
+    <header class="bg-white border-b border-slate-200 sticky top-0 z-50 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Identidad del Organismo -->
+                <div class="flex items-center space-x-3 sm:space-x-4">
+                    <div class="bg-blue-700 text-white p-2.5 rounded-xl shadow-sm flex-shrink-0">
+                        <!-- Icono SVG Institucional (Edificio / Vivienda) -->
+                        <svg class="w-6 h-6 sm:w-7 sm:h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="block text-xs font-semibold uppercase tracking-wider text-blue-700">
+                            Dirección de Vivienda
+                        </span>
+                        <h1 class="text-base sm:text-lg font-bold text-slate-900 leading-tight">
+                            Sistema de Automatización de Notificaciones
+                        </h1>
+                    </div>
+                </div>
+
+                <!-- Navegación rápida y Acceso Directo -->
+                <div class="flex items-center space-x-6">
+                    <nav class="hidden md:flex space-x-6 text-sm font-medium text-slate-600">
+                        <a href="#problematica" class="hover:text-blue-700 transition-colors">Contexto</a>
+                        <a href="#funcionamiento" class="hover:text-blue-700 transition-colors">¿Cómo funciona?</a>
+                        <a href="#objetivos" class="hover:text-blue-700 transition-colors">Objetivos</a>
+                    </nav>
+                    
+                    <!-- NOTA PARA PYTHON (Flask/Django): 
+                         Cambia href="/generar" por tu ruta real o usa {{ url_for('generar') }} -->
+                    <a href="/generar" 
+                       class="inline-flex items-center px-4 py-2.5 bg-blue-700 hover:bg-blue-800 text-white text-sm font-semibold rounded-xl shadow-sm transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-600">
+                        <span>Generar PDF</span>
+                        <svg class="ml-2 w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-grow">
+        <!-- =====================================================================
+             2. HERO SECTION (Propósito Principal y CTA)
+             ===================================================================== -->
+        <section class="relative bg-gradient-to-br from-slate-900 via-slate-800 to-blue-950 text-white overflow-hidden">
+            <!-- Patrón decorativo sutil de fondo -->
+            <div class="absolute inset-0 opacity-10">
+                <svg class="h-full w-full" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <pattern id="grid-pattern" width="40" height="40" patternUnits="userSpaceOnUse">
+                            <path d="M 40 0 L 0 0 0 40" fill="none" stroke="white" stroke-width="1"/>
+                        </pattern>
+                    </defs>
+                    <rect width="100%" height="100%" fill="url(#grid-pattern)" />
+                </svg>
+            </div>
+
+            <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-28">
+                <div class="max-w-3xl">
+                    <!-- Etiqueta de Tecnología / Estado -->
+                    <div class="inline-flex items-center space-x-2 bg-blue-900/60 border border-blue-700/50 rounded-full px-3.5 py-1.5 mb-6">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                        <span class="text-xs sm:text-sm font-medium text-blue-100">
+                            Gestión Administrativa Automatizada • Motor Python
+                        </span>
+                    </div>
+
+                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-white leading-tight mb-6">
+                        Generación masiva y automática de notificaciones de mora
+                    </h2>
+
+                    <p class="text-base sm:text-lg lg:text-xl text-slate-300 leading-relaxed mb-8">
+                        Plataforma web diseñada para la <strong>Dirección de Vivienda</strong> que transforma listados de clientes con cuotas impagas (CSV) en un documento <strong>PDF consolidado</strong>, listo para su impresión o envío inmediato.
+                    </p>
+
+                    <!-- Botones de Acción Principal -->
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <!-- NOTA PARA PYTHON (Flask/Django): 
+                             Actualiza el atributo href="/generar" hacia la vista donde subes el CSV -->
+                        <a href="/generar" 
+                           class="inline-flex items-center justify-center px-6 py-4 bg-blue-600 hover:bg-blue-500 text-white text-base font-semibold rounded-xl shadow-lg shadow-blue-950/50 transition-all duration-200 transform hover:-translate-y-0.5">
+                            <svg class="w-5 h-5 mr-2.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                            </svg>
+                            Ir al Generador de PDF
+                        </a>
+
+                        <a href="#funcionamiento" 
+                           class="inline-flex items-center justify-center px-6 py-4 bg-white/10 hover:bg-white/15 text-white border border-white/20 text-base font-medium rounded-xl transition-colors">
+                            Conocer el proceso
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             3. PROBLEMÁTICA Y CONTEXTO OPERATIVO
+             ===================================================================== -->
+        <section id="problematica" class="py-16 sm:py-20 bg-white border-b border-slate-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                    <!-- Columna de Texto Explicativo -->
+                    <div class="lg:col-span-7">
+                        <span class="text-sm font-bold uppercase tracking-wider text-blue-700">
+                            Origen del Proyecto
+                        </span>
+                        <h3 class="mt-2 text-2xl sm:text-3xl font-bold text-slate-900">
+                            Superando la gestión manual y la carga operativa mensual
+                        </h3>
+                        <p class="mt-4 text-slate-600 text-base sm:text-lg leading-relaxed">
+                            El proyecto surge de la necesidad de automatizar el proceso de generación de notificaciones de la Dirección de Vivienda dirigidas a personas que presentan cuotas impagas de un plan habitacional.
+                        </p>
+                        <p class="mt-4 text-slate-600 text-base sm:text-lg leading-relaxed">
+                            Tradicionalmente, esta tarea se ha realizado de manera manual, demandando una cantidad considerable de tiempo operativo del personal administrativo y exponiendo la confección de los avisos a posibles errores de transcripción o formato.
+                        </p>
+                    </div>
+
+                    <!-- Columna de Métricas / Impacto -->
+                    <div class="lg:col-span-5">
+                        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 sm:p-8 shadow-sm">
+                            <div class="flex items-start space-x-4">
+                                <div class="bg-amber-100 text-amber-700 p-3 rounded-xl flex-shrink-0">
+                                    <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <p class="text-sm font-semibold text-slate-500 uppercase tracking-wide">
+                                        Volumen Operativo Mensual
+                                    </p>
+                                    <p class="mt-1 text-3xl sm:text-4xl font-extrabold text-slate-900">
+                                        ~250 casos / mes
+                                    </p>
+                                    <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+                                        Cantidad promedio de titulares en situación de mora procesados por período (variable según el ciclo de facturación).
+                                    </p>
+                                </div>
+                            </div>
+
+                            <hr class="my-6 border-slate-200">
+
+                            <div class="flex items-center justify-between text-sm">
+                                <span class="text-slate-500 font-medium">Modalidad anterior:</span>
+                                <span class="inline-flex items-center px-2.5 py-1 rounded-md font-medium bg-red-50 text-red-700 border border-red-200">
+                                    Confección Manual
+                                </span>
+                            </div>
+                            <div class="flex items-center justify-between text-sm mt-3">
+                                <span class="text-slate-500 font-medium">Nueva solución:</span>
+                                <span class="inline-flex items-center px-2.5 py-1 rounded-md font-medium bg-emerald-50 text-emerald-700 border border-emerald-200">
+                                    Automatización Web (CSV → PDF)
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             4. FUNCIONAMIENTO Y SOLUCIÓN TECNOLÓGICA (3 Pasos)
+             ===================================================================== -->
+        <section id="funcionamiento" class="py-16 sm:py-20 bg-slate-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-14">
+                    <span class="text-sm font-bold uppercase tracking-wider text-blue-700">
+                        Flujo de Trabajo
+                    </span>
+                    <h3 class="mt-2 text-2xl sm:text-3xl font-bold text-slate-900">
+                        ¿Cómo funciona la solución?
+                    </h3>
+                    <p class="mt-3 text-slate-600 text-base sm:text-lg">
+                        Desarrollada en <strong>Python</strong>, la aplicación simplifica todo el ciclo de emisión en tres pasos rápidos y estandarizados.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Paso 1: Carga CSV -->
+                    <div class="bg-white rounded-2xl p-7 border border-slate-200 shadow-sm hover:shadow-md transition-shadow relative">
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="w-12 h-12 bg-blue-50 text-blue-700 rounded-xl flex items-center justify-center">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12" />
+                                </svg>
+                            </div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-slate-400 bg-slate-100 px-3 py-1 rounded-full">
+                                Paso 01
+                            </span>
+                        </div>
+                        <h4 class="text-xl font-bold text-slate-900 mb-3">
+                            Carga de Listado CSV
+                        </h4>
+                        <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                            El operador sube mediante la interfaz web el archivo en formato <strong>CSV</strong> que contiene el padrón actualizado de clientes deudores y el detalle de sus cuotas impagas.
+                        </p>
+                    </div>
+
+                    <!-- Paso 2: Procesamiento Python -->
+                    <div class="bg-white rounded-2xl p-7 border border-slate-200 shadow-sm hover:shadow-md transition-shadow relative">
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="w-12 h-12 bg-blue-50 text-blue-700 rounded-xl flex items-center justify-center">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                                </svg>
+                            </div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-slate-400 bg-slate-100 px-3 py-1 rounded-full">
+                                Paso 02
+                            </span>
+                        </div>
+                        <h4 class="text-xl font-bold text-slate-900 mb-3">
+                            Procesamiento Automático
+                        </h4>
+                        <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                            El motor desarrollado en <strong>Python</strong> valida los registros, estructura los datos de cada titular y aplica automáticamente la plantilla oficial de notificación.
+                        </p>
+                    </div>
+
+                    <!-- Paso 3: PDF Consolidado -->
+                    <div class="bg-white rounded-2xl p-7 border border-slate-200 shadow-sm hover:shadow-md transition-shadow relative">
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="w-12 h-12 bg-blue-50 text-blue-700 rounded-xl flex items-center justify-center">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
+                                </svg>
+                            </div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-slate-400 bg-slate-100 px-3 py-1 rounded-full">
+                                Paso 03
+                            </span>
+                        </div>
+                        <h4 class="text-xl font-bold text-slate-900 mb-3">
+                            PDF Consolidado Listo
+                        </h4>
+                        <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                            El sistema entrega un único documento <strong>PDF consolidado</strong> que reúne todas las notificaciones individuales paginadas, listas para su impresión en lote o envío.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             5. OBJETIVOS DEL PROYECTO
+             ===================================================================== -->
+        <section id="objetivos" class="py-16 sm:py-20 bg-white border-t border-slate-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-3xl mb-12">
+                    <span class="text-sm font-bold uppercase tracking-wider text-blue-700">
+                        Metas Institucionales
+                    </span>
+                    <h3 class="mt-2 text-2xl sm:text-3xl font-bold text-slate-900">
+                        Objetivos del Proyecto
+                    </h3>
+                    <p class="mt-3 text-slate-600 text-base sm:text-lg">
+                        La implementación de esta herramienta persigue cuatro pilares fundamentales para modernizar la gestión administrativa:
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 lg:gap-8">
+                    <!-- Objetivo 1 -->
+                    <div class="flex items-start space-x-4 p-6 rounded-2xl bg-slate-50 border border-slate-200/80">
+                        <div class="bg-blue-700 text-white p-3 rounded-xl flex-shrink-0">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-bold text-slate-900">
+                                Optimizar los tiempos de gestión
+                            </h4>
+                            <p class="mt-1.5 text-slate-600 text-sm sm:text-base leading-relaxed">
+                                Transformar un proceso que demandaba horas o días de dedicación administrativa en una operación automatizada de apenas unos segundos.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Objetivo 2 -->
+                    <div class="flex items-start space-x-4 p-6 rounded-2xl bg-slate-50 border border-slate-200/80">
+                        <div class="bg-blue-700 text-white p-3 rounded-xl flex-shrink-0">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
+                            </svg>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-bold text-slate-900">
+                                Reducir las tareas manuales
+                            </h4>
+                            <p class="mt-1.5 text-slate-600 text-sm sm:text-base leading-relaxed">
+                                Eliminar la edición documento por documento, permitiendo que el personal destine su tiempo a tareas de análisis y atención al ciudadano.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Objetivo 3 -->
+                    <div class="flex items-start space-x-4 p-6 rounded-2xl bg-slate-50 border border-slate-200/80">
+                        <div class="bg-blue-700 text-white p-3 rounded-xl flex-shrink-0">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-bold text-slate-900">
+                                Minimizar posibles errores
+                            </h4>
+                            <p class="mt-1.5 text-slate-600 text-sm sm:text-base leading-relaxed">
+                                Garantizar la integridad y exactitud de los datos volcados en cada notificación (nombres, montos y cuotas), evitando fallos humanos de carga.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Objetivo 4 -->
+                    <div class="flex items-start space-x-4 p-6 rounded-2xl bg-slate-50 border border-slate-200/80">
+                        <div class="bg-blue-700 text-white p-3 rounded-xl flex-shrink-0">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                            </svg>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-bold text-slate-900">
+                                Agilizar la comunicación con los clientes
+                            </h4>
+                            <p class="mt-1.5 text-slate-600 text-sm sm:text-base leading-relaxed">
+                                Asegurar que los titulares en situación de mora reciban sus notificaciones en tiempo y forma, facilitando la regularización de sus planes.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             6. LLAMADO A LA ACCIÓN FINAL (Bottom CTA)
+             ===================================================================== -->
+        <section class="py-14 sm:py-16 bg-blue-700 text-white">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h3 class="text-2xl sm:text-3xl font-bold">
+                    ¿Listo para procesar el padrón del período actual?
+                </h3>
+                <p class="mt-3 text-blue-100 text-base sm:text-lg max-w-2xl mx-auto">
+                    Accede al módulo de generación, carga tu archivo CSV de deudores y obtén el documento PDF consolidado en instantes.
+                </p>
+                <div class="mt-8">
+                    <!-- NOTA PARA PYTHON (Flask/Django): 
+                         Actualiza href="/generar" con la URL correspondiente a tu vista de generación -->
+                    <a href="/generar" 
+                       class="inline-flex items-center px-8 py-4 bg-white text-blue-800 hover:bg-blue-50 text-base font-bold rounded-xl shadow-lg transition-all duration-200 transform hover:-translate-y-0.5">
+                        <span>Comenzar Generación de Notificaciones</span>
+                        <svg class="ml-2.5 w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- =====================================================================
+         FOOTER INSTITUCIONAL
+         ===================================================================== -->
+    <footer class="bg-slate-900 text-slate-400 py-8 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-sm">
+            <div class="flex items-center space-x-2">
+                <span class="font-semibold text-slate-200">Dirección de Vivienda</span>
+                <span>•</span>
+                <span>Sistema de Gestión de Notificaciones</span>
+            </div>
+            <div class="text-slate-500 text-xs sm:text-sm">
+                Desarrollado con Python &amp; Tailwind CSS
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

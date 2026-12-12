@@ -62,6 +62,11 @@ def vista_generar(request: Request) -> HTMLResponse:
             context={
                 "nombre_archivo": None,
                 "ruta_csv": None,
+                # Datos crudos (Antes)
+                "filas_crudo": 0,
+                "columnas_crudo": [],
+                "registros_crudo": [],
+                # Datos limpios (Después)
                 "filas": 0,
                 "columnas": [],
                 "registros": [],
@@ -78,13 +83,6 @@ def cargar_csv(
     request: Request,
     archivo: UploadFile = File(...),
 ) -> HTMLResponse:
-    """
-    1. Lee el CSV sucio
-    2. Lo guarda en backend/data/
-    3. Lo limpia y modela
-    4. Guarda el CSV y JSON limpios en backend/data/gold/
-    5. Prepara los datos limpios para la vista
-    """
     nombre_seguro = os.path.basename(archivo.filename or "datos.csv")
     try:
         # 1. Leer bytes una sola vez y cargar con Pandas
@@ -101,12 +99,17 @@ def cargar_csv(
         )
 
         # 3. Limpiar y modelar el DataFrame
-        df_limpio = modelar_datos(df_crudo)
+        df_limpio = modelar_datos(df_crudo.copy())
 
         # 4. Guardar CSV y JSON limpios en backend/data/gold/
         exportar_a_gold(df_limpio, nombre_base=nombre_seguro)
 
-        # 5. Preparar datos limpios para mostrar en la vista
+        # 5. Preparar datos CRUDOS (Antes) para la vista
+        columnas_crudo = list(df_crudo.columns)
+        registros_crudo = df_crudo.fillna("").to_dict(orient="records")
+        filas_crudo = len(df_crudo)
+
+        # 6. Preparar datos LIMPIOS (Después) para la vista
         columnas = list(df_limpio.columns)
         registros = df_limpio.fillna("").to_dict(orient="records")
         filas = len(df_limpio)
@@ -114,6 +117,9 @@ def cargar_csv(
         contexto = {
             "nombre_archivo": nombre_seguro,
             "ruta_csv": ruta_csv_sucio,
+            "filas_crudo": filas_crudo,
+            "columnas_crudo": columnas_crudo,
+            "registros_crudo": registros_crudo,
             "filas": filas,
             "columnas": columnas,
             "registros": registros,
@@ -124,6 +130,9 @@ def cargar_csv(
         contexto = {
             "nombre_archivo": nombre_seguro,
             "ruta_csv": None,
+            "filas_crudo": 0,
+            "columnas_crudo": [],
+            "registros_crudo": [],
             "filas": 0,
             "columnas": [],
             "registros": [],

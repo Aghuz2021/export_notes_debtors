@@ -15,7 +15,7 @@
 <body class="min-h-screen bg-slate-50 text-slate-800 antialiased selection:bg-blue-600 selection:text-white flex flex-col">
 
     <!-- Barra de navegación institucional -->
-    <header class="sticky top-0 z-50 border-b border-slate-200/80 bg-white/90 backdrop-blur-md">
+    <header class="sticky top-0 z-40 border-b border-slate-200/80 bg-white/90 backdrop-blur-md">
         <div class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
             <div class="flex items-center gap-3">
                 <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-blue-700 text-white shadow-md shadow-blue-700/20">
@@ -36,7 +36,7 @@
 
             <div class="flex items-center gap-3">
                 <span class="hidden rounded-lg border border-slate-200 bg-slate-100 px-3 py-1.5 text-xs font-semibold text-slate-600 sm:inline-block">
-                    FastAPI · Pandas · Jinja2
+                    Versión 1.0
                 </span>
                 <a href="/" class="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-4 py-2 text-xs font-semibold text-slate-700 shadow-sm transition hover:bg-slate-50 hover:text-slate-900">
                     <svg class="h-3.5 w-3.5 text-slate-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -49,7 +49,7 @@
     </header>
 
     <!-- Contenedor principal -->
-    <main class="mx-auto w-full max-w-6xl flex-1 px-6 py-10 space-y-6">
+    <main class="mx-auto w-full max-w-6xl flex-1 px-6 py-10 space-y-8">
 
         <!-- Tarjeta de carga -->
         <section class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
@@ -65,7 +65,7 @@
                 </div>
             </div>
 
-            <form action="/cargar-csv" method="post" enctype="multipart/form-data" class="space-y-5">
+            <form id="form-cargar-csv" action="/cargar-csv" method="post" enctype="multipart/form-data" class="space-y-5">
                 <label
                     for="archivo"
                     class="group flex cursor-pointer flex-col items-center justify-center rounded-2xl border-2 border-dashed border-slate-300 bg-slate-50/70 px-6 py-12 text-center transition hover:border-blue-600 hover:bg-blue-50/40"
@@ -94,13 +94,14 @@
 
                 <div class="flex flex-wrap items-center justify-end gap-3 pt-2">
                     <a
-                        href="/"
+                        href="/generar"
                         class="rounded-xl border border-slate-300 bg-white px-5 py-2.5 text-sm font-semibold text-slate-700 transition hover:bg-slate-50 hover:text-slate-900"
                     >
                         Limpiar
                     </a>
                     <button
-                        type="submit"
+                        type="button"
+                        onclick="confirmarCargaCSV()"
                         class="inline-flex items-center gap-2 rounded-xl bg-blue-700 px-6 py-2.5 text-sm font-bold text-white shadow-md shadow-blue-700/20 transition hover:bg-blue-800 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2"
                     >
                         <span>Cargar CSV</span>
@@ -136,38 +137,109 @@
         </div>
         {% endif %}
 
-        <!-- Resumen y tabla de registros -->
-        {% if columnas %}
+        <!-- ========================================================= -->
+        <!-- BLOQUE 1: ANTES — VISTA PREVIA DEL CSV ORIGINAL (CRUDO)   -->
+        <!-- ========================================================= -->
+        {% if columnas_crudo %}
         <section class="overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm">
-            <div class="flex flex-col justify-between gap-4 border-b border-slate-200 bg-slate-50/60 px-6 py-5 sm:flex-row sm:items-center">
+            <div class="flex flex-col justify-between gap-4 border-b border-slate-200 bg-amber-50/50 px-6 py-5 sm:flex-row sm:items-center">
                 <div>
-                    <div class="flex items-center gap-2">
-                        <h3 class="text-base font-bold text-slate-900">Vista previa del CSV</h3>
+                    <div class="flex items-center gap-2.5">
+                        <span class="rounded-md border border-amber-300 bg-amber-100 px-2.5 py-0.5 text-[11px] font-extrabold uppercase tracking-wider text-amber-800">
+                            Antes · CSV Original
+                        </span>
+                        <h3 class="text-base font-bold text-slate-900">Vista previa del CSV cargado</h3>
                     </div>
-                    <p class="mt-0.5 text-xs text-slate-500">
-                        Archivo cargado: <span class="font-semibold text-slate-800">{{ nombre_archivo }}</span>
+                    <p class="mt-1 text-xs text-slate-500">
+                        Archivo sin procesar guardado en <code class="text-slate-700">backend/data/</code>: <span class="font-semibold text-slate-800">{{ nombre_archivo }}</span>
+                    </p>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-2.5">
+                    <span class="rounded-lg border border-amber-200 bg-amber-50 px-3 py-1.5 text-xs font-bold text-amber-800">
+                        {{ filas_crudo }} filas
+                    </span>
+                    <span class="rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-bold text-slate-700">
+                        {{ columnas_crudo | length }} columnas
+                    </span>
+                </div>
+            </div>
+
+            <div class="max-h-[340px] overflow-y-auto overflow-x-auto">
+                <table class="min-w-full divide-y divide-slate-200 text-left text-sm">
+                    <thead class="sticky top-0 z-10 bg-slate-100 text-xs font-bold uppercase tracking-wider text-slate-600">
+                        <tr>
+                            {% for col in columnas_crudo %}
+                            <th scope="col" class="px-4 py-3.5">{{ col }}</th>
+                            {% endfor %}
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-100 bg-white">
+                        {% for fila in registros_crudo %}
+                        <tr class="transition hover:bg-amber-50/30">
+                            {% for col in columnas_crudo %}
+                            <td class="whitespace-nowrap px-4 py-3 text-slate-600">
+                                {{ fila[col] }}
+                            </td>
+                            {% endfor %}
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        </section>
+        {% endif %}
+
+        <!-- Separador visual de transformación entre Antes y Después -->
+        {% if columnas_crudo and columnas %}
+        <div class="flex items-center justify-center">
+            <div class="inline-flex items-center gap-2 rounded-full border border-blue-200 bg-blue-50 px-4 py-1.5 text-xs font-bold text-blue-700 shadow-sm">
+                <svg class="h-4 w-4 text-blue-600" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+                </svg>
+                <span>Limpieza y modelado aplicado · Exportado a Gold</span>
+            </div>
+        </div>
+        {% endif %}
+
+        <!-- ========================================================= -->
+        <!-- BLOQUE 2: DESPUÉS — CSV LIMPIO Y BOTÓN GENERAR PDF        -->
+        <!-- ========================================================= -->
+        {% if columnas %}
+        <section class="overflow-hidden rounded-3xl border-2 border-emerald-500/30 bg-white shadow-md">
+            <div class="flex flex-col justify-between gap-4 border-b border-slate-200 bg-emerald-50/40 px-6 py-5 sm:flex-row sm:items-center">
+                <div>
+                    <div class="flex items-center gap-2.5">
+                        <span class="rounded-md border border-emerald-300 bg-emerald-100 px-2.5 py-0.5 text-[11px] font-extrabold uppercase tracking-wider text-emerald-800">
+                            Después · CSV Limpio (Gold)
+                        </span>
+                        <h3 class="text-base font-bold text-slate-900">Padrón depurado listo para notificación</h3>
+                    </div>
+                    <p class="mt-1 text-xs text-slate-500">
+                        Datos normalizados y exportados a <code class="text-slate-700">backend/data/gold/</code>
                     </p>
                 </div>
 
                 <div class="flex flex-wrap items-center gap-3">
                     <span class="rounded-lg border border-emerald-200 bg-emerald-50 px-3 py-1.5 text-xs font-bold text-emerald-700">
-                        {{ filas }} filas
+                        {{ filas }} filas válidas
                     </span>
                     <span class="rounded-lg border border-blue-200 bg-blue-50 px-3 py-1.5 text-xs font-bold text-blue-700">
                         {{ columnas | length }} columnas
                     </span>
 
-                    <!-- Botón para generar notificaciones -->
-                    <form action="/generar-notificaciones" method="post" class="inline">
+                    <!-- Botón para generar PDF -->
+                    <form id="form-generar-pdf" action="/generar-notificaciones" method="post" class="inline">
                         <input type="hidden" name="nombre_archivo" value="{{ nombre_archivo }}">
                         <button
-                            type="submit"
+                            type="button"
+                            onclick="confirmarGeneracionPDF('{{ nombre_archivo }}', '{{ filas }}')"
                             class="inline-flex items-center gap-2 rounded-xl bg-emerald-600 px-5 py-2.5 text-xs font-bold text-white shadow-md shadow-emerald-600/20 transition hover:bg-emerald-700 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:ring-offset-2"
                         >
                             <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
                             </svg>
-                            <span>Generar notificaciones PDF</span>
+                            <span>Generar PDF</span>
                         </button>
                     </form>
                 </div>
@@ -184,9 +256,9 @@
                     </thead>
                     <tbody class="divide-y divide-slate-100 bg-white">
                         {% for fila in registros %}
-                        <tr class="transition hover:bg-blue-50/40">
+                        <tr class="transition hover:bg-emerald-50/40">
                             {% for col in columnas %}
-                            <td class="whitespace-nowrap px-4 py-3 text-slate-700">
+                            <td class="whitespace-nowrap px-4 py-3 font-medium text-slate-700">
                                 {{ fila[col] }}
                             </td>
                             {% endfor %}
@@ -207,6 +279,148 @@
             <p>Módulo de Procesamiento CSV y Generación PDF</p>
         </div>
     </footer>
+
+    <!-- ========================================================= -->
+    <!-- POPUP (MODAL) DE CONFIRMACIÓN                             -->
+    <!-- ========================================================= -->
+    <div id="modal-confirmacion" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 p-4 backdrop-blur-xs transition-opacity" aria-modal="true" role="dialog">
+        <div class="w-full max-w-md overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-2xl">
+            <div class="p-6 sm:p-7">
+                <div class="flex items-start gap-4">
+                    <div id="modal-icono-contenedor" class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-blue-100 text-blue-700">
+                        <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                    </div>
+                    <div class="flex-1">
+                        <h3 id="modal-titulo" class="text-lg font-extrabold text-slate-900">
+                            Confirmar acción
+                        </h3>
+                        <p id="modal-mensaje" class="mt-2 text-sm leading-relaxed text-slate-600">
+                            ¿Estás seguro de que deseás continuar?
+                        </p>
+                        <div id="modal-detalle" class="mt-3 rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-2.5 text-xs font-semibold text-slate-700">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex items-center justify-end gap-3 border-t border-slate-100 bg-slate-50/80 px-6 py-4">
+                <button
+                    type="button"
+                    id="btn-modal-cancelar"
+                    onclick="cerrarModal()"
+                    class="rounded-xl border border-slate-300 bg-white px-4 py-2 text-xs font-bold text-slate-700 transition hover:bg-slate-100"
+                >
+                    Cancelar
+                </button>
+                <button
+                    type="button"
+                    id="btn-modal-confirmar"
+                    class="inline-flex items-center gap-2 rounded-xl bg-blue-700 px-5 py-2 text-xs font-bold text-white shadow-md transition hover:bg-blue-800"
+                >
+                    Confirmar
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let formularioPendiente = null;
+        let esDescargaPDF = false;
+
+        function abrirModal({ titulo, mensaje, detalle, textoConfirmar, estiloColor, formId, descarga }) {
+            formularioPendiente = document.getElementById(formId);
+            esDescargaPDF = descarga;
+
+            document.getElementById('modal-titulo').textContent = titulo;
+            document.getElementById('modal-mensaje').textContent = mensaje;
+            document.getElementById('modal-detalle').textContent = detalle;
+
+            const btnConfirmar = document.getElementById('btn-modal-confirmar');
+            const iconoContenedor = document.getElementById('modal-icono-contenedor');
+
+            btnConfirmar.textContent = textoConfirmar;
+            btnConfirmar.disabled = false;
+
+            if (estiloColor === 'emerald') {
+                iconoContenedor.className = 'flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-emerald-100 text-emerald-700';
+                btnConfirmar.className = 'inline-flex items-center gap-2 rounded-xl bg-emerald-600 px-5 py-2 text-xs font-bold text-white shadow-md shadow-emerald-600/20 transition hover:bg-emerald-700';
+            } else {
+                iconoContenedor.className = 'flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-blue-100 text-blue-700';
+                btnConfirmar.className = 'inline-flex items-center gap-2 rounded-xl bg-blue-700 px-5 py-2 text-xs font-bold text-white shadow-md shadow-blue-700/20 transition hover:bg-blue-800';
+            }
+
+            const modal = document.getElementById('modal-confirmacion');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function cerrarModal() {
+            const modal = document.getElementById('modal-confirmacion');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            formularioPendiente = null;
+        }
+
+        function confirmarCargaCSV() {
+            const inputArchivo = document.getElementById('archivo');
+            if (!inputArchivo.files || inputArchivo.files.length === 0) {
+                inputArchivo.reportValidity();
+                return;
+            }
+
+            const nombreArchivo = inputArchivo.files[0].name;
+            abrirModal({
+                titulo: '¿Confirmar carga del padrón CSV?',
+                mensaje: 'El archivo se guardará en el servidor, se limpiarán sus registros y se exportará la versión depurada.',
+                detalle: 'Archivo: ' + nombreArchivo,
+                textoConfirmar: 'Sí, cargar y procesar',
+                estiloColor: 'blue',
+                formId: 'form-cargar-csv',
+                descarga: false
+            });
+        }
+
+        function confirmarGeneracionPDF(nombreArchivo, cantidadFilas) {
+            abrirModal({
+                titulo: '¿Confirmar generación de notificaciones?',
+                mensaje: 'Se creará y descargará un único archivo PDF consolidado con todas las notificaciones del padrón depurado.',
+                detalle: `Padrón: ${nombreArchivo} (${cantidadFilas} notificaciones)`,
+                textoConfirmar: 'Sí, generar PDF',
+                estiloColor: 'emerald',
+                formId: 'form-generar-pdf',
+                descarga: true
+            });
+        }
+
+        document.getElementById('btn-modal-confirmar').addEventListener('click', function () {
+            if (!formularioPendiente) return;
+
+            this.disabled = true;
+            this.textContent = 'Procesando...';
+
+            const formAEnviar = formularioPendiente;
+
+            if (esDescargaPDF) {
+                // Como /generar-notificaciones devuelve una descarga (attachment) y no recarga la página,
+                // cerramos el modal automáticamente tras iniciar el envío.
+                formAEnviar.submit();
+                setTimeout(() => {
+                    cerrarModal();
+                }, 800);
+            } else {
+                formAEnviar.submit();
+            }
+        });
+
+        // Cerrar modal con la tecla Escape
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape') {
+                cerrarModal();
+            }
+        });
+    </script>
 
 </body>
 </html>

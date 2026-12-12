@@ -2,13 +2,11 @@
 
 from io import BytesIO
 import os
-from fastapi import FastAPI, File, Form, Request, UploadFile
-from fastapi.responses import HTMLResponse
+from fastapi import FastAPI, File, Form, HTTPException, Request, UploadFile
+from fastapi.responses import FileResponse, HTMLResponse
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 import pandas as pd
-from fastapi import Form, HTTPException
-from fastapi.responses import HTMLResponse, FileResponse
 
 from backend.pipeline.modelado import exportar_a_gold, modelar_datos
 from backend.pipeline.notificaciones import generar_notificaciones_desde_json
@@ -38,8 +36,25 @@ def guardar_csv(contenido_bytes: bytes, nombre_archivo: str) -> str:
 
 
 @app.get("/", response_class=HTMLResponse)
-def inicio(request: Request) -> HTMLResponse:
-    """Muestra la vista inicial."""
+def portada():
+    """Muestra la portada institucional con los objetivos del proyecto."""
+    ruta_inicio = os.path.join(RUTA_FRONTEND, "inicio.html")
+    if not os.path.isfile(ruta_inicio):
+        archivos_en_frontend = os.listdir(RUTA_FRONTEND) if os.path.isdir(RUTA_FRONTEND) else "Carpeta no encontrada"
+        return HTMLResponse(
+            content=(
+                f"<h3>No se encontró 'inicio.html'</h3>"
+                f"<p><b>Ruta buscada:</b> {ruta_inicio}</p>"
+                f"<p><b>Archivos actuales en frontend/:</b> {archivos_en_frontend}</p>"
+            ),
+            status_code=500,
+        )
+    return FileResponse(ruta_inicio)
+
+
+@app.get("/generar", response_class=HTMLResponse)
+def vista_generar(request: Request) -> HTMLResponse:
+    """Muestra la vista de carga de CSV y previsualización."""
     try:
         return templates.TemplateResponse(
             request=request,
@@ -122,6 +137,7 @@ def cargar_csv(
         context=contexto,
     )
 
+
 @app.post("/generar-notificaciones")
 def generar_notificaciones(nombre_archivo: str = Form(...)):
     try:
@@ -135,11 +151,11 @@ def generar_notificaciones(nombre_archivo: str = Form(...)):
             path=resultado["ruta_pdf"],
             media_type="application/pdf",
             filename=resultado["nombre_pdf"],
-            content_disposition_type="attachment"
+            content_disposition_type="attachment",
         )
 
     except Exception as e:
         raise HTTPException(
             status_code=500,
-            detail=f"Error al generar las notificaciones: {e}"
+            detail=f"Error al generar las notificaciones: {e}",
         )
